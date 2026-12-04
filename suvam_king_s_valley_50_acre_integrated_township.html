@@ -1,0 +1,2058 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#061C33" />
+  <title>Suvam King's Valley | 50-Acre Integrated Township – Infovalley-2, New Bhubaneswar</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#0B355C',
+            emeraldRich: '#124D85',
+            emeraldDark: '#061C33',
+            royalGold: '#F37021',
+            goldBright: '#FF8C3B',
+            goldSoft: '#FFF3E8',
+            ivoryBg: '#F6F9FC',
+            inkDark: '#0F1E2E',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            royal: ['"Cinzel"', 'serif'],
+          },
+          boxShadow: {
+            'royal': '0 20px 50px -12px rgba(11, 53, 92, 0.18)',
+            'gold-glow': '0 10px 30px -5px rgba(243, 112, 33, 0.42)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body { max-width: 100%; overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+    body { background-color: #F6F9FC; color: #0F1E2E; font-family: 'Plus Jakarta Sans', sans-serif; }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FFB37B 0%, #F37021 52%, #D9570B 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .royal-hero-bg {
+      background: radial-gradient(circle at 82% 15%, rgba(243, 112, 33, 0.24) 0%, transparent 45%),
+                  radial-gradient(circle at 15% 85%, rgba(18, 77, 133, 0.55) 0%, transparent 50%),
+                  linear-gradient(145deg, #051629 0%, #0B355C 52%, #114A80 100%);
+    }
+    .gold-border-card { border: 1px solid rgba(243, 112, 33, 0.35); }
+
+    /* ---------- Scroll reveal ---------- */
+    .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s cubic-bezier(.22,1,.36,1), transform .75s cubic-bezier(.22,1,.36,1); transition-delay: var(--d, 0ms); }
+    .js .reveal.in { opacity: 1; transform: none; }
+    .reveal .dist-bar { width: 0; transition: width 1.1s cubic-bezier(.22,1,.36,1) .25s; }
+    .reveal.in .dist-bar { width: var(--w); }
+    .js .dist-row:not(.reveal) .dist-bar { width: var(--w); }
+
+    /* ---------- Ambient motion ---------- */
+    @keyframes floaty { 0%,100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-14px,0); } }
+    @keyframes drift { 0%,100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(18px,-10px,0) scale(1.08); } }
+    .orb { position: absolute; border-radius: 9999px; filter: blur(60px); pointer-events: none; }
+    .orb-a { width: 260px; height: 260px; background: rgba(243,112,33,.28); top: -60px; right: -80px; animation: drift 9s ease-in-out infinite; }
+    .orb-b { width: 320px; height: 320px; background: rgba(56,140,230,.25); bottom: -120px; left: -100px; animation: drift 11s ease-in-out infinite reverse; }
+    .hero-grid { position: absolute; inset: 0; opacity: .07; pointer-events: none;
+      background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+      background-size: 38px 38px; mask-image: radial-gradient(circle at 50% 30%, #000 0%, transparent 72%); -webkit-mask-image: radial-gradient(circle at 50% 30%, #000 0%, transparent 72%); }
+    .float-slow { animation: floaty 6s ease-in-out infinite; }
+
+    @keyframes shimmer { 0% { transform: translateX(-120%) skewX(-18deg); } 60%,100% { transform: translateX(260%) skewX(-18deg); } }
+    .shine { position: relative; overflow: hidden; }
+    .shine::after { content: ""; position: absolute; top: 0; bottom: 0; width: 38%; left: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.5), transparent); animation: shimmer 3.6s ease-in-out infinite; pointer-events: none; }
+
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .marquee-mask { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+    .marquee-track { display: inline-flex; white-space: nowrap; width: max-content; animation: marquee 18s linear infinite; }
+    .marquee-track span { padding-right: 2.5rem; }
+    @media (min-width: 768px) { .marquee-track { animation: none; } .marquee-track span:nth-child(2) { display: none; } .marquee-mask { -webkit-mask-image: none; mask-image: none; } }
+
+    @keyframes pulseRing { 0% { transform: scale(0.85); opacity: 0.9; } 70% { transform: scale(2.1); opacity: 0; } 100% { transform: scale(2.1); opacity: 0; } }
+    .beacon-ring { transform-origin: center; transform-box: fill-box; animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -36; } }
+    .route-flow-line { stroke-dasharray: 10 8; animation: dashFlow 1.2s linear infinite; }
+
+    @keyframes selPulse { 0%,100% { filter: drop-shadow(0 0 3px rgba(250,204,21,.9)); } 50% { filter: drop-shadow(0 0 14px rgba(250,204,21,1)); } }
+    .map-node { transition: opacity .3s ease; }
+    .map-node.is-selected { animation: selPulse 1.6s ease-in-out infinite; }
+
+    @keyframes panelIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .panel-in { animation: panelIn .45s cubic-bezier(.22,1,.36,1); }
+    @keyframes sheetUp { from { opacity: 0; transform: translateY(40px) scale(.98); } to { opacity: 1; transform: none; } }
+    .sheet-in { animation: sheetUp .38s cubic-bezier(.22,1,.36,1); }
+    @keyframes viewFade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .view-fade { animation: viewFade .5s cubic-bezier(.22,1,.36,1); }
+    @keyframes fadeOut { to { opacity: 0; visibility: hidden; } }
+    .hint-fade { animation: fadeOut .6s ease 6s forwards; }
+
+    .chart-bar-transition { transition: height 0.85s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .pb-safe { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+
+    /* Press feedback for all tappables */
+    .press { transition: transform .15s ease, box-shadow .2s ease, background-color .2s ease; }
+    .press:active { transform: scale(.96); }
+    @media (hover: hover) { .lift:hover { transform: translateY(-4px); } }
+    .lift { transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s ease, border-color .3s ease; }
+
+    /* Carousel dots */
+    .dot { display: inline-block; height: 6px; width: 6px; border-radius: 9999px; background: rgba(11,53,92,.22); transition: all .3s ease; cursor: pointer; }
+    .dot.on { width: 20px; background: #F37021; }
+    .dots-dark .dot { background: rgba(255,255,255,.28); }
+    .dots-dark .dot.on { background: #FF8C3B; }
+
+    /* Gold range slider */
+    input[type=range].range-gold { -webkit-appearance: none; appearance: none; height: 8px; border-radius: 9999px; background: linear-gradient(90deg, #F37021 var(--p, 44%), rgba(255,255,255,.18) var(--p, 44%)); outline: none; touch-action: pan-y; }
+    input[type=range].range-gold::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; border-radius: 9999px; background: #fff; border: 4px solid #F37021; box-shadow: 0 4px 14px rgba(243,112,33,.55); cursor: grab; }
+    input[type=range].range-gold::-moz-range-thumb { width: 22px; height: 22px; border-radius: 9999px; background: #fff; border: 4px solid #F37021; box-shadow: 0 4px 14px rgba(243,112,33,.55); cursor: grab; }
+
+    /* Route map */
+    #route-map-svg { display: block; width: 100%; aspect-ratio: 4 / 5; max-height: 72vh; touch-action: pan-y; cursor: grab; }
+    #route-map-svg:active { cursor: grabbing; }
+    @media (min-width: 768px) { #route-map-svg { aspect-ratio: 960 / 680; max-height: none; } }
+
+    /* Ripple */
+    .ripple-fx { position: absolute; border-radius: 9999px; transform: scale(0); background: rgba(255,255,255,.4); animation: rippleGo .6s ease-out; pointer-events: none; }
+    @keyframes rippleGo { to { transform: scale(4); opacity: 0; } }
+
+    /* Scroll progress */
+    #scroll-progress { transition: width .1s linear; }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #F6F9FC; }
+    ::-webkit-scrollbar-thumb { background: #124D85; border-radius: 9999px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body class="antialiased pb-28 lg:pb-0">
+
+  <!-- Scroll progress -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] w-0 z-[70] bg-gradient-to-r from-royalGold to-goldBright"></div>
+
+  <!-- TOP ANNOUNCEMENT BAR (scrolling ticker on mobile) -->
+  <div class="bg-emeraldDark text-white text-[11px] sm:text-xs py-1.5 sm:py-2 px-3 sm:px-4 border-b border-royalGold/35">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2.5">
+      <span class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-royalGold/25 text-goldBright font-bold text-[10px] sm:text-[11px] uppercase tracking-wider">
+        <i class="fa-solid fa-crown text-[9px]"></i> Odisha's 1st
+      </span>
+      <div class="flex-1 min-w-0 overflow-hidden marquee-mask">
+        <div class="marquee-track text-white/90 font-medium">
+          <span>Infovalley-2, Janla • Dipti Ranjan Mahapatra (Director of Business &amp; Project Dev.)</span>
+          <span aria-hidden="true">Infovalley-2, Janla • Dipti Ranjan Mahapatra (Director of Business &amp; Project Dev.)</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
+        <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" title="Suvam King's Valley Project Site" aria-label="King's Valley Site" class="inline-flex items-center gap-1 text-sky-300 hover:text-white font-bold transition">
+          <i class="fa-solid fa-location-dot text-goldBright"></i>
+          <span class="hidden md:inline">King's Valley Site</span>
+          <span class="hidden sm:inline md:hidden">Site</span>
+        </a>
+        <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" title="Suvam Infra Projects Pvt. Ltd. Registered Office" aria-label="Office Address" class="inline-flex items-center gap-1 text-amber-200 hover:text-white font-bold transition">
+          <i class="fa-solid fa-building text-goldBright"></i>
+          <span class="hidden md:inline">Office Address</span>
+          <span class="hidden sm:inline md:hidden">Office</span>
+        </a>
+        <a href="tel:+917681037392" class="inline-flex items-center gap-1 text-goldBright hover:text-white font-bold transition">
+          <i class="fa-solid fa-phone-volume text-xs"></i>
+          <span>7681037392</span>
+        </a>
+        <a href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20am%20interested%20in%20Suvam%20King%27s%20Valley%20(50-Acre%20Integrated%20Township)%20at%20Infovalley-2%2C%20Bhubaneswar." target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center gap-1.5 text-emerald-300 hover:text-white font-semibold transition">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY MAIN NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-xl border-b border-emeraldDeep/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-20 flex items-center justify-between gap-2">
+      <a href="#top" onclick="switchPageView('overview')" aria-label="Suvam Infra Projects Pvt. Ltd." class="flex items-center group shrink-0 py-1">
+        <canvas id="suvam-header-logo" class="h-9 sm:h-14 w-auto max-w-[135px] sm:max-w-[215px] object-contain transition transform group-hover:scale-[1.02]"></canvas>
+      </a>
+
+      <!-- Desktop View Switcher Pills -->
+      <nav class="hidden lg:flex items-center bg-ivoryBg p-1.5 rounded-full border border-emeraldDeep/15 gap-1.5">
+        <button id="nav-btn-overview" onclick="switchPageView('overview')" class="px-4 py-2 rounded-full text-xs xl:text-sm font-bold transition bg-emeraldDeep text-white shadow-sm">
+          1. Project Overview
+        </button>
+        <button id="nav-btn-corridor" onclick="switchPageView('corridor')" class="px-4 py-2 rounded-full text-xs xl:text-sm font-bold transition text-emeraldDeep hover:bg-emeraldDeep/10 flex items-center gap-1.5">
+          <i class="fa-solid fa-industry text-royalGold"></i>
+          <span>2. Mega Growth Corridor</span>
+        </button>
+        <button id="nav-btn-map" onclick="switchPageView('map')" class="px-4 py-2 rounded-full text-xs xl:text-sm font-bold transition text-emeraldDeep hover:bg-emeraldDeep/10 flex items-center gap-1.5">
+          <i class="fa-solid fa-map-location-dot text-royalGold"></i>
+          <span>3. Project Route Map</span>
+          <span class="px-1.5 py-0.5 text-[10px] uppercase font-extrabold rounded-full bg-goldSoft text-royalGold border border-royalGold/30">Live</span>
+        </button>
+      </nav>
+
+      <!-- Header CTAs -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" aria-label="King's Valley Project Site Google Maps" title="King's Valley Project Site Location" class="press hidden sm:inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3 py-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-emeraldDeep border border-emeraldDeep/20 font-bold text-xs transition">
+          <i class="fa-solid fa-location-dot text-royalGold text-sm"></i>
+          <span class="hidden xl:inline">King's Valley</span>
+        </a>
+        <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" aria-label="Suvam Infra Registered Office Address" title="Suvam Infra Projects Pvt. Ltd. Registered Office Address" class="press hidden sm:inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3 py-2 rounded-xl bg-goldSoft/80 hover:bg-goldSoft text-emeraldDeep border border-royalGold/35 font-bold text-xs transition">
+          <i class="fa-solid fa-building text-emeraldDeep text-sm"></i>
+          <span class="hidden xl:inline">Office Address</span>
+        </a>
+        <a href="tel:+917681037392" aria-label="Call Dipti Ranjan Mahapatra 7681037392" class="press inline-flex items-center justify-center gap-1.5 w-10 h-10 sm:w-auto sm:h-auto sm:min-h-[40px] sm:px-3.5 sm:py-2 rounded-full sm:rounded-xl bg-emeraldDeep hover:bg-emeraldRich text-white font-bold text-sm shadow-sm transition">
+          <i class="fa-solid fa-phone text-goldBright text-sm"></i>
+          <span class="hidden sm:inline">7681037392</span>
+        </a>
+        <a href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20am%20interested%20in%20Suvam%20King%27s%20Valley%20(50-Acre%20Integrated%20Township)%20at%20Infovalley-2%2C%20Bhubaneswar." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Dipti Ranjan Mahapatra 7681037392" class="press shine inline-flex items-center justify-center gap-1.5 w-10 h-10 sm:w-auto sm:h-auto sm:min-h-[40px] sm:px-3.5 sm:py-2 rounded-full sm:rounded-xl bg-[#1FAF53] hover:bg-[#199646] text-white font-bold text-sm shadow-sm transition">
+          <i class="fa-brands fa-whatsapp text-lg sm:text-base"></i>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+        <button onclick="openCallbackModal()" class="press hidden md:inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-xl border-2 border-royalGold text-emeraldDeep hover:bg-goldSoft font-bold text-xs sm:text-sm transition">
+          <i class="fa-regular fa-calendar-check text-royalGold"></i>
+          <span>Site Visit</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 1: MAIN TOWNSHIP OVERVIEW & COMPLETE PROJECT DOSSIER             -->
+  <!-- ===================================================================== -->
+  <main id="view-overview" class="w-full overflow-x-hidden">
+
+    <!-- HERO BANNER -->
+    <section id="top" class="royal-hero-bg text-white relative overflow-hidden">
+      <div class="orb orb-a" data-parallax="0.12"></div>
+      <div class="orb orb-b" data-parallax="-0.08"></div>
+      <div class="hero-grid"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16 lg:py-20 relative z-10">
+        <div class="reveal flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-3.5 p-3.5 sm:px-5 sm:py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-royalGold/45 mb-7 sm:mb-8">
+          <span class="self-start shrink-0 px-3 py-1 rounded-lg bg-royalGold text-white font-extrabold text-[11px] sm:text-xs uppercase tracking-wider shine">
+            The Right Time to Invest
+          </span>
+          <span class="text-xs sm:text-sm text-white/95 font-medium leading-relaxed">
+            Implementation &amp; Execution Phase (expected to be consolidated by 2035) for Residential Opportunities with
+            <strong class="text-goldBright font-extrabold">104% Real Estate Growth Trajectory</strong> over the last 4 years.
+          </span>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-7 lg:gap-12 items-start">
+          <!-- Left Main Title & Badges -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="reveal space-y-2.5" style="--d:80ms">
+              <div class="inline-flex items-center gap-2 text-goldBright font-bold tracking-[0.18em] text-[10px] sm:text-sm uppercase">
+                <i class="fa-solid fa-crown"></i> SUVAM INFRA PROJECTS PVT. LTD.
+              </div>
+              <h1 class="font-royal text-[2rem] sm:text-4xl lg:text-5xl xl:text-[3.4rem] font-extrabold tracking-tight leading-[1.1]">
+                <span class="gold-gradient-text">SUVAM KING'S VALLEY</span>
+              </h1>
+              <div class="pt-1 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-3.5">
+                <span class="self-start px-4 py-1.5 rounded-xl bg-gradient-to-r from-royalGold to-goldBright text-white font-extrabold text-xs sm:text-base tracking-wide shadow-gold-glow shine">
+                  50-ACRE INTEGRATED TOWNSHIP
+                </span>
+                <span class="text-goldBright font-semibold italic text-sm sm:text-lg">
+                  — First of Its Kind in Odisha —
+                </span>
+              </div>
+            </div>
+
+            <!-- 3 Core Hero Badges (swipeable on mobile) -->
+            <div>
+              <div id="hero-badges" class="reveal flex sm:grid sm:grid-cols-3 gap-3 sm:gap-3.5 overflow-x-auto sm:overflow-visible snap-x snap-mandatory no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 pb-1" style="--d:140ms">
+                <div class="lift snap-center shrink-0 w-[80%] sm:w-auto p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 flex flex-col justify-between">
+                  <div class="flex items-center gap-2 text-goldBright text-[11px] font-bold uppercase mb-1.5">
+                    <i class="fa-solid fa-location-dot"></i> Prime Location
+                  </div>
+                  <div class="font-bold text-sm text-white leading-snug">Infovalley-2, Janla (New Bhubaneswar)</div>
+                  <div class="text-xs text-sky-200 mt-1.5">Connected to the <strong>650-Acre Infocity</strong></div>
+                </div>
+
+                <div class="lift snap-center shrink-0 w-[80%] sm:w-auto p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-royalGold/45 flex flex-col justify-between">
+                  <div class="flex items-center gap-2 text-goldBright text-[11px] font-bold uppercase mb-1.5">
+                    <i class="fa-solid fa-certificate"></i> Plot Status
+                  </div>
+                  <div class="font-bold text-sm text-white leading-snug">Yellow Zone &amp; Gharabari Plots</div>
+                  <div class="text-xs text-sky-200 mt-1.5">Ready for Residential &amp; Integrated Living</div>
+                </div>
+
+                <div class="lift snap-center shrink-0 w-[80%] sm:w-auto p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 flex flex-col justify-between">
+                  <div class="flex items-center gap-2 text-goldBright text-[11px] font-bold uppercase mb-1.5">
+                    <i class="fa-solid fa-crown"></i> Township Vision
+                  </div>
+                  <div class="font-bold text-sm text-white leading-snug">A Premium Integrated Township</div>
+                  <div class="text-xs text-sky-200 mt-1.5">with World-Class Amenities</div>
+                </div>
+              </div>
+              <div id="hero-badges-dots" class="dots-dark sm:hidden flex items-center justify-center gap-1.5 mt-3"></div>
+            </div>
+
+            <!-- Official Point of Contact Card -->
+            <div class="reveal p-4 sm:p-5 rounded-2xl bg-emeraldDark/80 border border-royalGold/50 flex flex-col gap-3.5" style="--d:200ms">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-extrabold uppercase tracking-wider text-goldBright">Official Project &amp; Business Inquiry Desk</div>
+                  <div class="text-base sm:text-lg font-extrabold text-white mt-0.5">Dipti Ranjan Mahapatra</div>
+                  <div class="text-xs text-sky-200 font-semibold mt-0.5">Director of Business and Project Development • +91 7681037392</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-3 border-t border-white/10">
+                <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press min-h-[46px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-xs transition">
+                  <i class="fa-solid fa-location-dot text-goldBright"></i>
+                  <span>King's Valley Project Site</span>
+                </a>
+                <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" class="press min-h-[46px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-royalGold/20 hover:bg-royalGold/30 border border-royalGold/50 text-goldBright font-bold text-xs transition">
+                  <i class="fa-solid fa-building text-white"></i>
+                  <span>Suvam Registered Office</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Primary CTAs -->
+            <div class="reveal flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1" style="--d:260ms">
+              <a href="tel:+917681037392" class="press shine w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-royalGold to-goldBright hover:brightness-105 text-white font-extrabold text-sm sm:text-base shadow-gold-glow transition">
+                <i class="fa-solid fa-phone-volume text-base sm:text-lg"></i>
+                <span>Call Dipti: 7681037392</span>
+              </a>
+
+              <a href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20am%20interested%20in%20Suvam%20King%27s%20Valley%20(50-Acre%20Integrated%20Township)%20at%20Infovalley-2%2C%20Bhubaneswar." target="_blank" rel="noopener noreferrer" class="press w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#1FAF53] hover:bg-[#199646] text-white font-extrabold text-sm sm:text-base shadow-lg transition">
+                <i class="fa-brands fa-whatsapp text-lg sm:text-xl"></i>
+                <span>WhatsApp Dipti</span>
+              </a>
+
+              <button onclick="switchPageView('map')" class="press w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-sm sm:text-base transition">
+                <i class="fa-solid fa-map-location-dot text-goldBright"></i>
+                <span>Project Route Map</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Interactive Quick Snapshot Card -->
+          <div class="lg:col-span-5 reveal" style="--d:160ms">
+            <div class="rounded-3xl bg-white/10 backdrop-blur-md border border-royalGold/45 p-5 sm:p-7 shadow-2xl space-y-5 lg:float-slow">
+              <div class="flex items-center justify-between gap-3 border-b border-white/15 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-goldBright">Indicative Entry Price</span>
+                  <div class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5"><span data-count="3200" data-prefix="₹">₹3,200</span> <span class="text-sm font-semibold text-sky-200">/ sq. ft. (2026)</span></div>
+                </div>
+                <span class="shrink-0 px-3 py-1.5 rounded-xl bg-royalGold text-white font-extrabold text-xs sm:text-sm shine">
+                  ~6.9X by 2035
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="p-3.5 rounded-2xl bg-emeraldDark/75 border border-white/10">
+                  <div class="text-sky-200 text-[11px] uppercase font-bold">2035 Indicative</div>
+                  <div class="text-base sm:text-xl font-extrabold text-goldBright mt-0.5"><span data-count="22179" data-prefix="₹" data-suffix=" / sq.ft.">₹22,179 / sq.ft.</span></div>
+                  <div class="text-[11px] text-white/75 mt-0.5">@ 24% p.a. CAGR</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-emeraldDark/75 border border-white/10">
+                  <div class="text-sky-200 text-[11px] uppercase font-bold">Connectivity</div>
+                  <div class="text-base sm:text-xl font-extrabold text-white mt-0.5">60 ft • 50 ft • 40 ft</div>
+                  <div class="text-[11px] text-white/75 mt-0.5">Blacktop + 6-Lane RRR</div>
+                </div>
+              </div>
+
+              <div class="space-y-2.5 text-xs sm:text-sm text-sky-100 py-1">
+                <div class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-goldBright mt-0.5"></i><span>Adjacent to RBI Data Centre &amp; Bagchi Cancer Hospital</span></div>
+                <div class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-goldBright mt-0.5"></i><span>8 Km from AIIMS &amp; NISER • 10 Km from Airport</span></div>
+                <div class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-goldBright mt-0.5"></i><span>Yellow Zone &amp; Gharabari Converted Plots</span></div>
+              </div>
+
+              <div class="space-y-3 pt-1">
+                <button onclick="openCallbackModal()" class="press w-full min-h-[50px] py-3 px-4 rounded-2xl bg-white text-emeraldDeep hover:bg-goldSoft font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow">
+                  <i class="fa-regular fa-calendar-check text-royalGold"></i>
+                  <span>Book Site Visit</span>
+                </button>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press w-full min-h-[46px] py-2.5 px-3 rounded-xl bg-emeraldDark text-goldBright border border-royalGold/50 hover:bg-emeraldDeep font-extrabold text-[11px] sm:text-xs transition flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>King's Valley Site</span>
+                  </a>
+                  <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" class="press w-full min-h-[46px] py-2.5 px-3 rounded-xl bg-emeraldDark text-sky-200 border border-white/25 hover:bg-emeraldDeep font-extrabold text-[11px] sm:text-xs transition flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-building text-goldBright"></i>
+                    <span>Office Address</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY 24% GROWTH — 8 PILLARS (swipe carousel on mobile) -->
+    <section class="py-11 sm:py-18 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="reveal text-center max-w-3xl mx-auto mb-7 sm:mb-12">
+        <span class="px-3.5 py-1.5 rounded-full bg-emeraldDeep text-goldBright font-extrabold text-xs uppercase tracking-wider">
+          8 Strategic Growth Catalysts
+        </span>
+        <h2 class="font-royal text-xl sm:text-3xl lg:text-4xl font-extrabold text-emeraldDeep mt-3.5 leading-snug">
+          WHY 24% GROWTH FOR SUVAM KING'S VALLEY IS JUSTIFIED ?
+        </h2>
+        <p class="sm:hidden text-[11px] font-semibold text-slate-500 mt-2"><i class="fa-solid fa-hand-pointer text-royalGold mr-1"></i> Swipe to explore all 8 catalysts</p>
+      </div>
+
+      <div id="pillars-grid" class="flex sm:grid gap-4 sm:gap-5 overflow-x-auto sm:overflow-visible snap-x snap-mandatory no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 pb-2 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Populated by renderPillars() -->
+      </div>
+      <div id="pillars-dots" class="sm:hidden flex items-center justify-center gap-1.5 mt-4"></div>
+    </section>
+
+    <!-- THREE APPRECIATION SCENARIOS (2026 - 2035) & INTERACTIVE PLOT CALCULATOR -->
+    <section id="growth-section" class="py-11 sm:py-18 px-4 sm:px-6 lg:px-8 bg-emeraldDeep text-white relative overflow-hidden">
+      <div class="orb orb-a opacity-60" style="top:auto;bottom:-120px"></div>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="reveal text-center max-w-3xl mx-auto mb-7 sm:mb-12">
+          <span class="px-3.5 py-1.5 rounded-full bg-royalGold text-white font-extrabold text-xs uppercase tracking-wider">
+            Three Appreciation Scenarios (2026 – 2035)
+          </span>
+          <h2 class="font-royal text-xl sm:text-3xl lg:text-4xl font-extrabold text-white mt-3.5">
+            9-YEAR ILLUSTRATIVE VALUE TRAJECTORY
+          </h2>
+          <p class="text-xs sm:text-sm text-sky-200 mt-2">
+            Tap any scenario card below to update the 2026–2035 chart and plot value estimator.
+          </p>
+        </div>
+
+        <!-- 3 Clickable Scenario Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 sm:gap-5 mb-7 sm:mb-8" data-stagger>
+          <button type="button" id="card-scenario-conservative" onclick="selectScenario('conservative')" class="press lift text-left p-4 sm:p-6 rounded-3xl bg-white/10 border-2 border-white/15 hover:border-sky-300 transition">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-sky-300">Conservative Market Benchmark</div>
+            <div class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">14% <span class="text-sm font-semibold text-sky-200">p.a. CAGR</span></div>
+            <div class="mt-3.5 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-sky-200">Indicative Value by 2035:</span>
+              <strong class="text-base text-sky-300">₹10,406 / sq. ft.</strong>
+            </div>
+          </button>
+
+          <button type="button" id="card-scenario-corridor" onclick="selectScenario('corridor')" class="press lift text-left p-4 sm:p-6 rounded-3xl bg-white/10 border-2 border-white/15 hover:border-emerald-300 transition">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-300">Janla – Infovalley-2 Growth Corridor</div>
+            <div class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">18% <span class="text-sm font-semibold text-emerald-200">p.a. CAGR</span></div>
+            <div class="mt-3.5 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-emerald-200">Indicative Value by 2035:</span>
+              <strong class="text-base text-emerald-300">₹14,193 / sq. ft.</strong>
+            </div>
+          </button>
+
+          <button type="button" id="card-scenario-suvam" onclick="selectScenario('suvam')" class="press lift text-left p-4 sm:p-6 rounded-3xl bg-white/15 border-2 border-goldBright shadow-gold-glow transition">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-goldBright">Suvam King's Valley Potential</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-royalGold text-white text-[10px] font-extrabold">~6.9X</span>
+            </div>
+            <div class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">24% <span class="text-sm font-semibold text-goldBright">p.a. CAGR</span></div>
+            <div class="mt-3.5 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-sky-100">Indicative Value by 2035:</span>
+              <strong class="text-base text-goldBright">₹22,179 / sq. ft.</strong>
+            </div>
+          </button>
+        </div>
+
+        <!-- Chart + Plot Value Estimator -->
+        <div class="reveal rounded-3xl bg-emeraldDark/90 border border-royalGold/40 p-4 sm:p-8 shadow-2xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 sm:pb-5 border-b border-white/10">
+            <h3 id="chart-heading" class="font-extrabold text-[13px] sm:text-lg text-goldBright leading-snug">
+              9-YEAR PROJECT POTENTIAL (SUVAM KING'S VALLEY @ 24% p.a.)
+            </h3>
+            <span class="text-xs text-sky-200 font-semibold">Starting Price: ₹3,200 / sq. ft. (2026)</span>
+          </div>
+
+          <!-- Mobile interactive sparkline -->
+          <div class="md:hidden mt-4">
+            <svg id="mobile-spark" viewBox="0 0 320 160" class="w-full h-auto"></svg>
+          </div>
+
+          <!-- Desktop Vertical Bar Chart -->
+          <div id="growth-bars-container" class="hidden md:grid grid-cols-10 gap-3 h-72 pt-8 pb-2 items-end"></div>
+
+          <!-- Year scrubber -->
+          <div class="mt-5 rounded-2xl bg-white/5 border border-white/10 p-4">
+            <div class="flex items-center justify-between gap-2 text-xs font-bold text-sky-200 mb-3">
+              <span><i class="fa-solid fa-sliders text-goldBright mr-1.5"></i>Scrub the year</span>
+              <span id="scrub-year-label" class="text-goldBright text-right">2030 • ₹7,565 / sq. ft.</span>
+            </div>
+            <input id="year-slider" type="range" min="0" max="9" value="4" step="1" class="range-gold w-full" aria-label="Select year" />
+            <div class="flex justify-between text-[10px] text-sky-300 mt-1.5 font-semibold"><span>2026</span><span>2035</span></div>
+          </div>
+
+          <!-- Mobile 2x5 Progress Card Grid -->
+          <div id="mobile-growth-grid" class="grid md:hidden grid-cols-2 gap-2.5 pt-4"></div>
+
+          <!-- Interactive Plot Calculator Row -->
+          <div class="mt-7 pt-6 border-t border-white/15 grid lg:grid-cols-12 gap-5 items-center">
+            <div class="lg:col-span-6">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-goldBright mb-2.5">Interactive Plot Value Estimator (Select Plot Area)</div>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                <button type="button" onclick="selectPlotSize(1200)" data-size="1200" class="press plot-size-btn min-h-[46px] px-3 py-2 rounded-xl bg-emeraldDeep text-white border border-white/15 font-extrabold text-xs transition">1,200 sq.ft.</button>
+                <button type="button" onclick="selectPlotSize(1500)" data-size="1500" class="press plot-size-btn min-h-[46px] px-3 py-2 rounded-xl bg-royalGold text-white border border-royalGold font-extrabold text-xs transition">1,500 sq.ft.</button>
+                <button type="button" onclick="selectPlotSize(2000)" data-size="2000" class="press plot-size-btn min-h-[46px] px-3 py-2 rounded-xl bg-emeraldDeep text-white border border-white/15 font-extrabold text-xs transition">2,000 sq.ft.</button>
+                <button type="button" onclick="selectPlotSize(2400)" data-size="2400" class="press plot-size-btn min-h-[46px] px-3 py-2 rounded-xl bg-emeraldDeep text-white border border-white/15 font-extrabold text-xs transition">2,400 sq.ft.</button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 grid grid-cols-2 gap-3">
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/15">
+                <div class="text-[11px] uppercase font-bold text-sky-200">2026 Base Value (@ ₹3,200)</div>
+                <div id="calc-entry-val" class="text-lg sm:text-2xl font-extrabold text-white mt-1">₹48.00 Lakhs</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-gradient-to-r from-royalGold/30 to-goldBright/20 border border-goldBright">
+                <div class="text-[11px] uppercase font-bold text-goldBright">2035 Indicative Value</div>
+                <div id="calc-2035-val" class="text-lg sm:text-2xl font-extrabold text-goldBright mt-1">₹3.33 Cr</div>
+              </div>
+              <div class="col-span-2 p-4 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-between gap-3">
+                <div>
+                  <div id="calc-year-label" class="text-[11px] uppercase font-bold text-sky-200">Indicative Value in 2030</div>
+                  <div id="calc-year-val" class="text-lg sm:text-2xl font-extrabold text-white mt-1">₹1.13 Cr</div>
+                </div>
+                <span id="calc-year-mult" class="shrink-0 px-3 py-1.5 rounded-xl bg-royalGold text-white font-extrabold text-xs sm:text-sm">2.4X</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-sky-200/75 mt-5 leading-relaxed">
+            <strong>Critical Disclaimer:</strong> All growth rates are illustrative mathematical assumptions based on a starting price of ₹3,200 per sq. ft. in 2026, compounded annually for 9 years. These are not assured market prices or returns. Actual prices depend on market conditions, approvals, infrastructure delivery and demand.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRATEGIC CONNECTIVITY DISTANCES, TOWNSHIP HIGHLIGHTS & PROPOSED FACILITIES -->
+    <section class="py-11 sm:py-18 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-5 lg:gap-8">
+        <!-- Strategic Connectivity - Key Distances -->
+        <div class="reveal lg:col-span-5 rounded-3xl bg-white p-5 sm:p-8 shadow-royal border border-emeraldDeep/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-royalGold mb-2">
+              <i class="fa-solid fa-compass"></i> Strategic Connectivity
+            </div>
+            <h3 class="font-royal text-xl sm:text-2xl font-extrabold text-emeraldDeep mb-5">Key Distances</h3>
+            <div class="space-y-2.5 text-xs sm:text-sm" data-stagger>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-plane-departure text-royalGold mr-2.5"></i>Bhubaneswar Airport</span><strong class="shrink-0 text-emeraldDeep">10 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:17%"></div></div></div>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-bus text-royalGold mr-2.5"></i>Bhubaneswar Baramunda Bus Stand</span><strong class="shrink-0 text-emeraldDeep">10 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:17%"></div></div></div>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-train text-royalGold mr-2.5"></i>Khordha Road Railway Station (Main Junction)</span><strong class="shrink-0 text-emeraldDeep">10 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:17%"></div></div></div>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-hospital text-rose-600 mr-2.5"></i>AIIMS</span><strong class="shrink-0 text-emeraldDeep">8 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:13%"></div></div></div>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-microscope text-royalGold mr-2.5"></i>NISER &amp; 350-bedded Homi Bhabha Cancer Centre</span><strong class="shrink-0 text-emeraldDeep">8 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:13%"></div></div></div>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-graduation-cap text-royalGold mr-2.5"></i>IIT Bhubaneswar</span><strong class="shrink-0 text-emeraldDeep">10 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:17%"></div></div></div>
+              <div class="dist-row press p-3.5 rounded-xl bg-ivoryBg"><div class="flex items-center justify-between gap-3"><span class="font-semibold text-emeraldDeep"><i class="fa-solid fa-gopuram text-royalGold mr-2.5"></i>Sri Jagannath Dham, Puri</span><strong class="shrink-0 text-emeraldDeep">60 Km</strong></div><div class="mt-2.5 h-1.5 rounded-full bg-emeraldDeep/10 overflow-hidden"><div class="dist-bar h-full rounded-full bg-gradient-to-r from-royalGold to-goldBright" style="--w:100%"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Township Highlights + Proposed Facilities -->
+        <div class="lg:col-span-7 space-y-5 lg:space-y-8">
+          <div class="reveal rounded-3xl bg-white p-5 sm:p-8 shadow-royal border border-emeraldDeep/10">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-royalGold mb-2">World-Class Infrastructure</div>
+            <h3 class="font-royal text-xl sm:text-2xl font-extrabold text-emeraldDeep mb-5">Township Highlights</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-3.5 text-xs sm:text-sm" data-stagger>
+              <div class="lift press p-4 rounded-2xl bg-ivoryBg border border-emeraldDeep/10 font-bold text-emeraldDeep"><i class="fa-solid fa-road text-royalGold block text-lg mb-2"></i>60-ft Main Road (Blacktop)</div>
+              <div class="lift press p-4 rounded-2xl bg-ivoryBg border border-emeraldDeep/10 font-bold text-emeraldDeep"><i class="fa-solid fa-route text-royalGold block text-lg mb-2"></i>50-ft &amp; 40-ft Blacktop Roads</div>
+              <div class="lift press p-4 rounded-2xl bg-ivoryBg border border-emeraldDeep/10 font-bold text-emeraldDeep"><i class="fa-solid fa-border-all text-royalGold block text-lg mb-2"></i>30-ft Paver Roads</div>
+              <div class="lift press p-4 rounded-2xl bg-ivoryBg border border-emeraldDeep/10 font-bold text-emeraldDeep"><i class="fa-solid fa-bolt text-royalGold block text-lg mb-2"></i>Underground Electrification &amp; Water Supply</div>
+              <div class="lift press p-4 rounded-2xl bg-ivoryBg border border-emeraldDeep/10 font-bold text-emeraldDeep col-span-2"><i class="fa-solid fa-seedling text-emerald-600 block text-lg mb-2"></i>Plantation &amp; Advanced Drainage Systems</div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl bg-white p-5 sm:p-8 shadow-royal border border-emeraldDeep/10">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-royalGold mb-2">Corridor Lifestyle &amp; Sports Ecosystem</div>
+            <h3 class="font-royal text-xl sm:text-2xl font-extrabold text-emeraldDeep mb-5">Proposed Facilities</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-3.5 text-xs sm:text-sm" data-stagger>
+              <div class="lift press p-4 rounded-2xl bg-goldSoft/60 border border-royalGold/30 font-bold text-emeraldDeep"><i class="fa-solid fa-bicycle text-royalGold block text-lg mb-2"></i>Indoor Velodrome</div>
+              <div class="lift press p-4 rounded-2xl bg-goldSoft/60 border border-royalGold/30 font-bold text-emeraldDeep"><i class="fa-solid fa-bullseye text-royalGold block text-lg mb-2"></i>Archery Stadium</div>
+              <div class="lift press p-4 rounded-2xl bg-goldSoft/60 border border-royalGold/30 font-bold text-emeraldDeep"><i class="fa-solid fa-dumbbell text-royalGold block text-lg mb-2"></i>High-Performance Training Centres</div>
+              <div class="lift press p-4 rounded-2xl bg-goldSoft/60 border border-royalGold/30 font-bold text-emeraldDeep"><i class="fa-solid fa-person-running text-royalGold block text-lg mb-2"></i>5-km Fitness Track</div>
+              <div class="lift press p-4 rounded-2xl bg-goldSoft/60 border border-royalGold/30 font-bold text-emeraldDeep col-span-2"><i class="fa-solid fa-masks-theater text-royalGold block text-lg mb-2"></i>Amphitheatre</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE PROJECT DOSSIER & MANAGING DIRECTOR MESSAGE -->
+    <section class="py-11 sm:py-18 px-4 sm:px-6 lg:px-8 bg-white border-t border-emeraldDeep/10">
+      <div class="max-w-7xl mx-auto">
+        <div class="reveal mb-6">
+          <span class="px-3.5 py-1.5 rounded-full bg-goldSoft text-amber-800 font-extrabold text-xs uppercase tracking-wider border border-royalGold/40">
+            Complete Township Dossier
+          </span>
+          <h2 class="font-royal text-xl sm:text-3xl font-extrabold text-emeraldDeep mt-3">
+            TOWNSHIP SPECIFICATIONS, LEGAL PROCESS &amp; MD MESSAGE
+          </h2>
+        </div>
+
+        <!-- 5 Interactive Dossier Tabs (sticky under header on mobile) -->
+        <div class="sticky top-14 sm:top-20 z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-2.5 bg-white/90 backdrop-blur-md">
+          <div class="flex items-center gap-2.5 overflow-x-auto no-scrollbar">
+            <button type="button" onclick="switchDossierTab('roads')" data-tab="roads" class="press dossier-tab-btn shrink-0 min-h-[44px] px-4 py-2 rounded-xl text-xs font-extrabold bg-emeraldDeep text-white shadow-sm transition">1. Township &amp; Roads</button>
+            <button type="button" onclick="switchDossierTab('legal')" data-tab="legal" class="press dossier-tab-btn shrink-0 min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold bg-white text-emeraldDeep border border-emeraldDeep/15 transition">2. 6-Step Legal &amp; Booking</button>
+            <button type="button" onclick="switchDossierTab('pricing')" data-tab="pricing" class="press dossier-tab-btn shrink-0 min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold bg-white text-emeraldDeep border border-emeraldDeep/15 transition">3. Price &amp; Market Comparison</button>
+            <button type="button" onclick="switchDossierTab('infovalley')" data-tab="infovalley" class="press dossier-tab-btn shrink-0 min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold bg-white text-emeraldDeep border border-emeraldDeep/15 transition">4. 613-Acre Infovalley</button>
+            <button type="button" onclick="switchDossierTab('timeline')" data-tab="timeline" class="press dossier-tab-btn shrink-0 min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold bg-white text-emeraldDeep border border-emeraldDeep/15 transition">5. 2026–2036 Timeline</button>
+          </div>
+          <div class="sm:hidden text-[10px] font-semibold text-slate-400 text-center mt-1.5"><i class="fa-solid fa-arrows-left-right mr-1"></i>Swipe the panel to switch tabs</div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-5 lg:gap-8 items-stretch mt-3">
+          <div id="dossier-panels" class="lg:col-span-7">
+            <!-- Panel 1 -->
+            <div id="dossier-panel-roads" class="dossier-panel rounded-3xl bg-ivoryBg p-5 sm:p-8 border border-emeraldDeep/10 h-full space-y-4">
+              <h3 class="font-extrabold text-lg sm:text-xl text-emeraldDeep">Integrated Township &amp; Road Hierarchy</h3>
+              <ul class="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <li><strong>• Project Scale:</strong> 50-Acre Integrated Township at Mouza Harapur, Thana Jatni, Dist. Khordha (Phase-1: 15–25 Acres, 500 Planned Plots).</li>
+                <li><strong>• Road Network:</strong> 60 ft Main Arterial Spine connecting to 150 ft 6-Lane Bagchi/RBI Road, 50 ft Collector Road, 40 ft Apartment Zone Road &amp; 30 ft Internal Paver Roads + 2 Existing 30 ft Blacktop Revenue Roads.</li>
+                <li><strong>• Community &amp; Amenities:</strong> 90-degree plotting layout, Corner plot options, Gated Society with 24×7 CCTV, Club House, Swimming Pool, Health Club &amp; Gym, Jogging Track, Temple, Children's Play Area, Shopping Complex, Hospital, English Medium School, Play School &amp; Library, Suvam Mandap, STP &amp; Utility Ducts.</li>
+              </ul>
+            </div>
+
+            <!-- Panel 2 -->
+            <div id="dossier-panel-legal" class="dossier-panel hidden rounded-3xl bg-ivoryBg p-5 sm:p-8 border border-emeraldDeep/10 h-full space-y-4">
+              <h3 class="font-extrabold text-lg sm:text-xl text-emeraldDeep">Transparent 6-Step Legal &amp; Payment Process</h3>
+              <ol class="space-y-2.5 text-xs sm:text-sm text-slate-700 list-decimal pl-5 leading-relaxed marker:font-extrabold marker:text-royalGold">
+                <li><strong>₹1 Lakh Initial Token:</strong> Book your plot with written refund protection if any unacceptable title issue arises.</li>
+                <li><strong>Independent Legal Verification:</strong> Receive Sale Deed, Khata/Plot Record, R.I. Report &amp; Land Map (Mouza Harapur, Scale 64"=1 Mile) for your own advocate/Amin check.</li>
+                <li><strong>Next ₹4 Lakh within 10 Days:</strong> Paid only after documents are legally satisfactory.</li>
+                <li><strong>30% Schedule &amp; Notarized Agreement:</strong> Executed on Judicial Notary Stamp Paper signed by the Managing Director with exact plot demarcation.</li>
+                <li><strong>Balance 70% at Registration (45–60 Days):</strong> Paid after R.I. report confirms clear demarcation and possession; registration within 3 months of agreement.</li>
+                <li><strong>Gharabari Conversion &amp; Mutation:</strong> Company provides Mutation &amp; Gharabari conversion (within 4 months in written agreement); 50% development charges borne by company and 50% by customer; registration &amp; boundary wall by customer.</li>
+              </ol>
+            </div>
+
+            <!-- Panel 3 -->
+            <div id="dossier-panel-pricing" class="dossier-panel hidden rounded-3xl bg-ivoryBg p-5 sm:p-8 border border-emeraldDeep/10 h-full space-y-4">
+              <h3 class="font-extrabold text-lg sm:text-xl text-emeraldDeep">Price Appreciation Journey &amp; Local Market Benchmarks</h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <strong>Quoted Project Revisions:</strong> Launch (April 2026) ₹2,500/sq.ft. → 1st Revision ₹2,700 (+8%) → 2nd Revision ₹3,000 (+11%) → 3rd Revision ₹3,200 (+7%) → Current ₹3,500/sq.ft. (+9%). Bank finance tie-ups with LIC Housing Finance, Aadhar Finance &amp; Kotak Mahindra (~10% indicative rate, subject to eligibility).
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs pt-1">
+                <div class="p-3 rounded-xl bg-white border border-slate-200"><span class="text-slate-500 block">Info Valley (2,000 sq.ft.)</span><strong class="text-emeraldDeep">₹1,800–2,200</strong></div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200"><span class="text-slate-500 block">Harapur (2,000 sq.ft.)</span><strong class="text-emeraldDeep">₹2,150–2,650</strong></div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200"><span class="text-slate-500 block">Arisol / Janla</span><strong class="text-emeraldDeep">₹2,500–2,650</strong></div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200"><span class="text-slate-500 block">Info Valley (1,499 sq.ft.)</span><strong class="text-emeraldDeep">₹2,900</strong></div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200"><span class="text-slate-500 block">Madanpur (1,615 sq.ft.)</span><strong class="text-emeraldDeep">₹3,070–4,000</strong></div>
+                <div class="p-3 rounded-xl bg-goldSoft border border-royalGold"><span class="text-amber-800 block">Suvam King's Valley</span><strong class="text-emeraldDeep">₹3,200–3,500/sq.ft.</strong></div>
+              </div>
+            </div>
+
+            <!-- Panel 4 -->
+            <div id="dossier-panel-infovalley" class="dossier-panel hidden rounded-3xl bg-ivoryBg p-5 sm:p-8 border border-emeraldDeep/10 h-full space-y-4">
+              <h3 class="font-extrabold text-lg sm:text-xl text-emeraldDeep">Infovalley – 613-Acre Planned IT &amp; Electronics Park</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs sm:text-sm pt-1">
+                <div class="p-4 rounded-2xl bg-white border border-emeraldDeep/10">
+                  <div class="font-extrabold text-emeraldDeep">Notified IT Special Economic Zone — 262 Acres</div>
+                  <div class="text-slate-600 mt-1.5">IT/ITES companies &amp; global technology firms.</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-emeraldDeep/10">
+                  <div class="font-extrabold text-emeraldDeep">Electronics Manufacturing Park — 160 Acres</div>
+                  <div class="text-slate-600 mt-1.5">Electronics &amp; ESDM units, supply chain &amp; logistics.</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-emeraldDeep/10">
+                  <div class="font-extrabold text-emeraldDeep">Business Park — 35 Acres</div>
+                  <div class="text-slate-600 mt-1.5">Offices, business services, startups &amp; innovation.</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-emeraldDeep/10">
+                  <div class="font-extrabold text-emeraldDeep">Open Green Area — 113 Acres</div>
+                  <div class="text-slate-600 mt-1.5">Green spaces, landscaping &amp; sustainable environment.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 5 -->
+            <div id="dossier-panel-timeline" class="dossier-panel hidden rounded-3xl bg-ivoryBg p-5 sm:p-8 border border-emeraldDeep/10 h-full space-y-4">
+              <h3 class="font-extrabold text-lg sm:text-xl text-emeraldDeep">Illustrative Corridor Growth Roadmap</h3>
+              <div class="space-y-3.5 text-xs sm:text-sm leading-relaxed">
+                <div class="p-4 rounded-2xl bg-white border-l-4 border-emeraldDeep">
+                  <strong class="text-emeraldDeep">Phase 1 (2026–2028) — Infrastructure Execution:</strong> RBI Data Centre becomes operational, RIR moves toward production, 3D Glass project develops, semiconductor projects progress, and roads/utilities improve.
+                </div>
+                <div class="p-4 rounded-2xl bg-white border-l-4 border-royalGold">
+                  <strong class="text-emeraldDeep">Phase 2 (2028–2031) — Occupancy &amp; Employment:</strong> Semiconductor and advanced packaging production broaden jobs, driving housing/rental demand and growth in retail, schools &amp; social infrastructure.
+                </div>
+                <div class="p-4 rounded-2xl bg-white border-l-4 border-sky-600">
+                  <strong class="text-emeraldDeep">Phase 3 (2031–2036) — Consolidation Phase:</strong> As Infovalley-2 matures into an established technology, semiconductor and data-centre cluster, nearby land may command stronger premiums.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Managing Director's Note -->
+          <div class="reveal lg:col-span-5 rounded-3xl bg-emeraldDeep text-white p-5 sm:p-8 shadow-royal flex flex-col justify-between relative overflow-hidden">
+            <div class="orb orb-a opacity-50" style="width:180px;height:180px;top:-50px;right:-50px"></div>
+            <div class="relative">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-royalGold/25 text-goldBright text-xs font-extrabold uppercase mb-3.5">
+                <i class="fa-solid fa-award"></i> 25+ Years Trust Since 2000
+              </div>
+              <h3 class="font-royal text-xl sm:text-2xl font-extrabold text-goldBright">Message from the Managing Director</h3>
+              <p class="text-xs sm:text-sm text-sky-100/90 mt-3.5 leading-relaxed">
+                "With the Central Government's initiatives, major institutional and industrial developments (including RBI Data Centre &amp; Cybersecurity Training Institute, SiCSem &amp; 3D Glass Solutions, Bagchi Sri Shankara Cancer Centre &amp; Bagchi Karunashraya Healthcare Facility), growing residential communities, and the planned infrastructure and amenities within Suvam Kings Valley, Info Valley-II is emerging as a landmark residential destination in New Bhubaneswar."
+              </p>
+            </div>
+
+            <div class="relative mt-6 pt-4 border-t border-white/15">
+              <div class="font-extrabold text-base text-white">Dr. Hemant Samantray</div>
+              <div class="text-xs text-goldBright font-semibold">Managing Director, Suvam Infra Projects Pvt. Ltd.</div>
+              <p class="text-[11px] text-sky-200/75 mt-2.5 leading-relaxed">
+                Note: Development timelines and appreciation prospects are indicative, subject to actual execution and market conditions. No return or price appreciation is guaranteed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 2: BAGCHI–RBI–INFOVALLEY MEGA CORRIDOR                           -->
+  <!-- ===================================================================== -->
+  <section id="view-corridor" class="hidden min-h-screen bg-ivoryBg pb-16 w-full overflow-x-hidden">
+    <div class="royal-hero-bg text-white py-8 sm:py-14 px-4 sm:px-6 lg:px-8 border-b border-royalGold/30 relative overflow-hidden">
+      <div class="orb orb-a"></div>
+      <div class="hero-grid"></div>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-goldBright mb-3">
+          <button onclick="switchPageView('overview')" class="hover:underline inline-flex items-center gap-1 min-h-[36px]">
+            <i class="fa-solid fa-arrow-left"></i> Overview
+          </button>
+          <span>•</span>
+          <span>Growth Corridor Analysis</span>
+          <span>•</span>
+          <button onclick="switchPageView('map')" class="hover:underline inline-flex items-center gap-1 text-emerald-200 min-h-[36px]">
+            View on Route Map →
+          </button>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-8">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-royalGold/20 text-goldBright font-extrabold text-[11px] sm:text-xs uppercase tracking-wider mb-2">
+              <i class="fa-solid fa-bolt"></i> A Hub of Healthcare • Technology • Education • Growth
+            </span>
+            <h1 class="font-royal text-[1.65rem] sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              BAGCHI – RBI – INFOVALLEY CORRIDOR, <span class="text-goldBright">BHUBANESWAR</span>
+            </h1>
+            <p class="text-emerald-100/90 text-sm sm:text-base mt-2.5 max-w-3xl leading-relaxed">
+              <strong>Mega Projects Surrounding Suvam Kings Valley:</strong> Area, investment, employment, timelines, and economic impact shaping the region's future.
+            </p>
+          </div>
+
+          <div class="lg:col-span-4 rounded-2xl bg-white/10 backdrop-blur-md border border-royalGold/40 p-4 sm:p-5">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-goldBright mb-2">Corridor Highlights</div>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="p-3 rounded-xl bg-emeraldDark/70">
+                <div class="text-lg font-extrabold text-white"><span data-count="7" data-suffix=" Mega">7 Mega</span></div>
+                <div class="text-emerald-200">Institutional Anchors</div>
+              </div>
+              <div class="p-3 rounded-xl bg-emeraldDark/70">
+                <div class="text-lg font-extrabold text-goldBright"><span data-count="613" data-suffix=" Acres">613 Acres</span></div>
+                <div class="text-emerald-200">Infovalley IT &amp; ESDM</div>
+              </div>
+              <div class="p-3 rounded-xl bg-emeraldDark/70">
+                <div class="text-lg font-extrabold text-white"><span data-count="22785" data-prefix="₹" data-suffix="+ Cr">₹22,785+ Cr</span></div>
+                <div class="text-emerald-200">Reported/Proposed Outlay</div>
+              </div>
+              <div class="p-3 rounded-xl bg-emeraldDark/70">
+                <div class="text-lg font-extrabold text-emerald-300"><span data-count="13270" data-suffix="+">13,270+</span></div>
+                <div class="text-emerald-200">Projected Direct Jobs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sector Filter Bar -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-6">
+      <div class="sticky top-14 sm:top-20 z-20 bg-white/95 backdrop-blur p-3 sm:p-4 rounded-2xl shadow-sm border border-emeraldDeep/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 sm:pb-0">
+          <button onclick="filterCorridorSector('all')" data-sector="all" class="press corridor-sec-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-emeraldDeep text-white transition">
+            All 7 Mega Projects
+          </button>
+          <button onclick="filterCorridorSector('operational')" data-sector="operational" class="press corridor-sec-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> Operational / Inaugurated
+          </button>
+          <button onclick="filterCorridorSector('healthcare')" data-sector="healthcare" class="press corridor-sec-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-hospital text-rose-600 mr-1"></i> Healthcare
+          </button>
+          <button onclick="filterCorridorSector('tech')" data-sector="tech" class="press corridor-sec-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-microchip text-sky-600 mr-1"></i> IT, Data Centre &amp; Semiconductor
+          </button>
+        </div>
+        <span class="hidden sm:inline text-xs font-semibold text-slate-500">Infovalley-2 Institutional Ecosystem</span>
+      </div>
+
+      <!-- Mega Project Cards (swipe carousel on mobile) -->
+      <div id="corridor-projects-grid" class="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 mt-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar -mx-4 px-4 md:mx-0 md:px-0 pb-2"></div>
+      <div class="md:hidden flex items-center justify-center gap-3 mt-3">
+        <span id="corridor-counter" class="text-[11px] font-extrabold text-emeraldDeep bg-white border border-emeraldDeep/10 rounded-full px-3 py-1">1 / 7</span>
+        <div id="corridor-dots" class="flex items-center gap-1.5"></div>
+      </div>
+
+      <!-- 4-Step Growth Flywheel -->
+      <div class="reveal mt-8 sm:mt-12 rounded-3xl bg-white p-5 sm:p-8 shadow-royal border border-emeraldDeep/10">
+        <div class="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
+          <span class="px-3 py-1 rounded-full bg-goldSoft text-amber-800 font-extrabold text-xs uppercase tracking-wider border border-royalGold/40">
+            Economic Multiplier Effect
+          </span>
+          <h2 class="text-xl sm:text-3xl font-extrabold text-emeraldDeep mt-2">
+            WHY THIS CORRIDOR MATTERS ?
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            The combination of healthcare, IT, education, and infrastructure creates a powerful 4-stage growth cycle for Bhubaneswar and Suvam King's Valley:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 relative" data-stagger>
+          <div class="lift p-4 sm:p-5 rounded-2xl bg-ivoryBg border border-emeraldDeep/15 relative">
+            <div class="w-9 h-9 rounded-xl bg-emeraldDeep text-goldBright font-extrabold text-sm flex items-center justify-center mb-3">01</div>
+            <h3 class="font-extrabold text-emeraldDeep text-base">Investment in Key Sectors</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Hospitals, IT, Semiconductors &amp; Education institutions anchoring capital.</p>
+            <i class="fa-solid fa-arrow-down lg:fa-arrow-right absolute -bottom-3.5 left-1/2 lg:left-auto lg:-right-3.5 lg:top-1/2 lg:bottom-auto -translate-x-1/2 lg:translate-x-0 lg:-translate-y-1/2 z-10 w-7 h-7 rounded-full bg-royalGold text-white text-xs flex items-center justify-center shadow"></i>
+          </div>
+
+          <div class="lift p-4 sm:p-5 rounded-2xl bg-ivoryBg border border-emeraldDeep/15 relative">
+            <div class="w-9 h-9 rounded-xl bg-emeraldDeep text-goldBright font-extrabold text-sm flex items-center justify-center mb-3">02</div>
+            <h3 class="font-extrabold text-emeraldDeep text-base">Jobs &amp; Business Activity</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Skilled jobs, suppliers, transport &amp; allied service ecosystems.</p>
+            <i class="fa-solid fa-arrow-down lg:fa-arrow-right absolute -bottom-3.5 left-1/2 lg:left-auto lg:-right-3.5 lg:top-1/2 lg:bottom-auto -translate-x-1/2 lg:translate-x-0 lg:-translate-y-1/2 z-10 w-7 h-7 rounded-full bg-royalGold text-white text-xs flex items-center justify-center shadow"></i>
+          </div>
+
+          <div class="lift p-4 sm:p-5 rounded-2xl bg-ivoryBg border border-emeraldDeep/15 relative">
+            <div class="w-9 h-9 rounded-xl bg-emeraldDeep text-goldBright font-extrabold text-sm flex items-center justify-center mb-3">03</div>
+            <h3 class="font-extrabold text-emeraldDeep text-base">Residential &amp; Commercial Demand</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Sustained demand for housing, rentals, retail, schools &amp; healthcare.</p>
+            <i class="fa-solid fa-arrow-down lg:fa-arrow-right absolute -bottom-3.5 left-1/2 lg:left-auto lg:-right-3.5 lg:top-1/2 lg:bottom-auto -translate-x-1/2 lg:translate-x-0 lg:-translate-y-1/2 z-10 w-7 h-7 rounded-full bg-royalGold text-white text-xs flex items-center justify-center shadow"></i>
+          </div>
+
+          <div class="lift p-4 sm:p-5 rounded-2xl bg-ivoryBg border border-emeraldDeep/15 relative">
+            <div class="w-9 h-9 rounded-xl bg-emeraldDeep text-goldBright font-extrabold text-sm flex items-center justify-center mb-3">04</div>
+            <h3 class="font-extrabold text-emeraldDeep text-base">More Infrastructure &amp; Connectivity</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Upgraded roads, utilities, public amenities &amp; long-term value growth.</p>
+          </div>
+        </div>
+
+        <div class="mt-7 pt-5 border-t border-slate-100 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+          <p class="text-[11px] sm:text-xs text-slate-500 leading-relaxed max-w-3xl">
+            <strong>Note:</strong> Project area, investment, employment and timelines are based on available public information and may be subject to change. Please verify with official sources for the latest updates.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-2.5 shrink-0">
+            <a href="tel:+917681037392" class="press min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emeraldDeep text-white font-bold text-xs sm:text-sm hover:bg-emeraldRich transition">
+              <i class="fa-solid fa-phone text-goldBright"></i> Call Dipti: 7681037392
+            </a>
+            <a href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20reviewed%20the%20Bagchi-RBI-Infovalley%20Mega%20Corridor%20details%20and%20want%20to%20visit%20Suvam%20King%27s%20Valley." target="_blank" rel="noopener noreferrer" class="press min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#1FAF53] text-white font-bold text-xs sm:text-sm hover:bg-[#199646] transition">
+              <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Site Visit
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 3: INTERACTIVE PROJECT ROUTE MAP                                 -->
+  <!-- ===================================================================== -->
+  <section id="view-map" class="hidden min-h-screen bg-ivoryBg pb-16 w-full overflow-x-hidden">
+    <div class="bg-emeraldDeep text-white py-6 sm:py-10 px-4 sm:px-6 lg:px-8 border-b border-royalGold/30">
+      <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-6">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-goldBright mb-2">
+            <button onclick="switchPageView('overview')" class="hover:underline inline-flex items-center gap-1 min-h-[36px]">
+              <i class="fa-solid fa-arrow-left"></i> Back to Overview
+            </button>
+            <span>•</span>
+            <span>Project Site : Suvam King's Valley</span>
+          </div>
+          <h1 class="font-royal text-xl sm:text-4xl font-extrabold tracking-tight">
+            PROJECT ROUTE MAP <span class="text-goldBright">(SCHEMATIC)</span>
+          </h1>
+          <p class="text-emerald-100/85 text-xs sm:text-sm mt-1.5 max-w-3xl leading-relaxed">
+            Interactive schematic matching the official route map: NH-16 (Kolkata ↑ / Chennai ↓), Gohira Chhak, GITA Eng. College, Badaraghunathpur, Jagsara, Deuliapatna, DN Homes, Arisa, Infocity-2, RBI Data Center, Bagchi Cancer Hospital &amp; Suvam King's Valley Project Site.
+          </p>
+        </div>
+        <div class="w-full lg:w-auto grid grid-cols-2 sm:flex sm:flex-wrap gap-2">
+          <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press col-span-2 sm:col-span-1 sm:flex-none min-h-[46px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-white text-emeraldDeep font-extrabold text-xs shadow hover:bg-goldSoft transition">
+            <i class="fa-solid fa-location-dot text-royalGold"></i> Open Google Maps
+          </a>
+          <button onclick="traceRoutePreset('nh16-to-project')" class="press sm:flex-none min-h-[46px] px-3.5 py-2 rounded-xl bg-royalGold text-white font-extrabold text-xs shadow hover:brightness-105 transition">
+            <i class="fa-solid fa-route mr-1"></i> Trace NH-16 → Project
+          </button>
+          <button onclick="traceRoutePreset('infocity-to-project')" class="press sm:flex-none min-h-[46px] px-3.5 py-2 rounded-xl bg-emeraldDark text-goldBright border border-royalGold/40 font-bold text-xs hover:bg-white/10 transition">
+            <i class="fa-solid fa-server mr-1"></i> Infocity-2 → Project
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6">
+      <!-- Filter Bar -->
+      <div class="bg-white p-3 sm:p-3.5 rounded-2xl shadow-sm border border-emeraldDeep/10 space-y-2.5 lg:space-y-0 lg:flex lg:items-center lg:justify-between lg:gap-3">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0" id="map-filter-pills">
+          <button onclick="filterMapCategory('all')" data-cat="all" class="press map-cat-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-emeraldDeep text-white transition">
+            All Schematic Nodes (12)
+          </button>
+          <button onclick="filterMapCategory('project')" data-cat="project" class="press map-cat-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-crown text-red-600 mr-1"></i> Project Site
+          </button>
+          <button onclick="filterMapCategory('highway')" data-cat="highway" class="press map-cat-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-road text-slate-700 mr-1"></i> NH-16 &amp; Gohira Chhak
+          </button>
+          <button onclick="filterMapCategory('anchors')" data-cat="anchors" class="press map-cat-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-hospital text-rose-600 mr-1"></i> Bagchi, RBI &amp; Infocity-2
+          </button>
+          <button onclick="filterMapCategory('edu-res')" data-cat="edu-res" class="press map-cat-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-graduation-cap text-indigo-600 mr-1"></i> GITA &amp; DN Homes
+          </button>
+          <button onclick="filterMapCategory('villages')" data-cat="villages" class="press map-cat-btn shrink-0 min-h-[42px] px-3.5 py-1.5 rounded-xl text-xs font-bold bg-ivoryBg text-emeraldDeep hover:bg-emeraldDeep/10 transition">
+            <i class="fa-solid fa-location-dot text-amber-600 mr-1"></i> Surrounding Villages
+          </button>
+        </div>
+
+        <!-- Zoom Controls -->
+        <div class="flex items-center justify-between lg:justify-end gap-2 pt-2 border-t border-slate-100 lg:border-0 lg:pt-0">
+          <span class="text-[11px] font-bold text-slate-500 lg:hidden">Map Zoom &amp; Reset:</span>
+          <div class="flex items-center gap-1.5">
+            <button onclick="zoomMap(-0.15)" aria-label="Zoom Out" class="press w-11 h-11 rounded-xl bg-ivoryBg hover:bg-emeraldDeep/10 text-emeraldDeep font-bold border border-emeraldDeep/15 flex items-center justify-center">
+              <i class="fa-solid fa-minus"></i>
+            </button>
+            <button onclick="zoomMap(0.15)" aria-label="Zoom In" class="press w-11 h-11 rounded-xl bg-ivoryBg hover:bg-emeraldDeep/10 text-emeraldDeep font-bold border border-emeraldDeep/15 flex items-center justify-center">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <button onclick="fitMap()" class="press px-3.5 h-11 rounded-xl bg-ivoryBg hover:bg-emeraldDeep/10 text-emeraldDeep font-bold text-xs border border-emeraldDeep/15">
+              <i class="fa-solid fa-expand mr-1"></i>Fit
+            </button>
+            <button onclick="resetMapZoom()" class="press px-3.5 h-11 rounded-xl bg-emeraldDeep text-white font-bold text-xs border border-emeraldDeep">
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map Canvas + Inspector -->
+      <div class="grid lg:grid-cols-12 gap-4 sm:gap-6 mt-4 sm:mt-6">
+        <div class="lg:col-span-8">
+          <div id="map-canvas-wrapper" class="rounded-3xl bg-[#F4EAD2] border-2 border-royalGold/60 shadow-royal overflow-hidden relative">
+            <div class="bg-[#0B2239] text-white px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs border-b-2 border-royalGold">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="shrink-0 inline-block w-2.5 h-2.5 rounded-full bg-goldBright animate-ping"></span>
+                <span class="font-extrabold tracking-wide text-goldBright truncate">Project Route Map (Schematic)</span>
+              </div>
+              <span class="shrink-0 text-[11px] text-white/80">Tap any landmark to inspect</span>
+            </div>
+
+            <div class="relative bg-gradient-to-b from-[#F8F1DF] via-[#F2E5C6] to-[#EBD9B1]" id="svg-scroll-frame">
+              <!-- Gesture hint -->
+              <div id="map-hint" class="hint-fade absolute top-2.5 left-1/2 -translate-x-1/2 z-10 pointer-events-none px-3 py-1.5 rounded-full bg-emeraldDark/85 text-white text-[10px] font-bold tracking-wide whitespace-nowrap shadow-lg">
+                <i class="fa-solid fa-hand-pointer text-goldBright mr-1"></i> Drag to pan • Pinch to zoom • Tap pins
+              </div>
+              <!-- Zoom level badge -->
+              <div id="map-zoom-badge" class="absolute top-2.5 right-2.5 z-10 pointer-events-none px-2 py-1 rounded-lg bg-white/85 text-emeraldDeep text-[10px] font-extrabold shadow">100%</div>
+
+              <svg id="route-map-svg" viewBox="0 0 960 680" preserveAspectRatio="xMidYMid meet" class="select-none">
+                <defs>
+                  <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1E1B18" flood-opacity="0.22" />
+                  </filter>
+                  <radialGradient id="goldPinGrad" cx="35%" cy="30%" r="70%">
+                    <stop offset="0%" stop-color="#FFF3B0" />
+                    <stop offset="55%" stop-color="#FACC15" />
+                    <stop offset="100%" stop-color="#B45309" />
+                  </radialGradient>
+                  <linearGradient id="crimsonShield" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#991B1B" />
+                    <stop offset="100%" stop-color="#580C0C" />
+                  </linearGradient>
+                  <pattern id="redHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                    <rect width="8" height="8" fill="#DC2626" />
+                    <line x1="0" y1="0" x2="0" y2="8" stroke="#991B1B" stroke-width="3.5" />
+                  </pattern>
+                </defs>
+
+                <rect x="-400" y="-400" width="1760" height="1480" fill="transparent" />
+
+                <!-- COMPASS ROSE -->
+                <g transform="translate(92, 82)">
+                  <polygon points="0,-36 7,-7 0,0 -7,-7" fill="#1E293B" />
+                  <polygon points="0,36 7,7 0,0 -7,7" fill="#475569" />
+                  <polygon points="-36,0 -7,-7 0,0 -7,7" fill="#475569" />
+                  <polygon points="36,0 7,-7 0,0 7,7" fill="#1E293B" />
+                  <polygon points="-18,-18 -3,-6 0,0 -6,-3" fill="#64748B" />
+                  <polygon points="18,-18 6,-3 0,0 3,-6" fill="#64748B" />
+                  <polygon points="-18,18 -6,3 0,0 -3,6" fill="#64748B" />
+                  <polygon points="18,18 3,6 0,0 6,3" fill="#64748B" />
+                  <circle cx="0" cy="0" r="4" fill="#FACC15" stroke="#1E293B" stroke-width="1.5" />
+                  <text x="0" y="-44" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">N</text>
+                  <text x="0" y="55" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">S</text>
+                  <text x="-49" y="5" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">W</text>
+                  <text x="49" y="5" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">E</text>
+                </g>
+
+                <!-- NH-16 HIGHWAY -->
+                <g class="map-node" data-key="nh16" data-category="highway" onclick="selectLandmark('nh16')" style="cursor:pointer;">
+                  <text x="860" y="64" text-anchor="middle" font-size="19" font-weight="900" fill="#1E293B" letter-spacing="0.5">KOLKATA ↑</text>
+                  <rect x="818" y="82" width="32" height="475" rx="3" fill="#1E293B" />
+                  <line x1="834" y1="92" x2="834" y2="548" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="14 12" />
+                  <rect x="866" y="82" width="32" height="475" rx="3" fill="#1E293B" />
+                  <line x1="882" y1="92" x2="882" y2="548" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="14 12" />
+                  <circle cx="858" cy="318" r="40" fill="#FACC15" stroke="#1E293B" stroke-width="3.5" filter="url(#dropShadow)" />
+                  <text x="858" y="325" text-anchor="middle" font-size="20" font-weight="900" fill="#1E293B">NH-16</text>
+                  <text x="860" y="586" text-anchor="middle" font-size="19" font-weight="900" fill="#1E293B" letter-spacing="0.5">CHENNAI ↓</text>
+                </g>
+
+                <!-- ROAD NETWORK -->
+                <g id="schematic-roads-layer" class="map-node" data-key="approach-roads" data-category="highway" onclick="selectLandmark('approach-roads')" style="cursor:pointer;">
+                  <path d="M 78 190 L 78 525 C 78 555 188 555 188 525 L 188 260" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 78 190 L 78 525 C 78 555 188 555 188 525 L 188 260" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8" />
+
+                  <path d="M 78 235 L 555 292 L 735 312 L 818 318" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 78 235 L 555 292 L 735 312 L 818 318" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8" />
+
+                  <path d="M 188 468 L 575 468 L 735 312" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 188 468 L 575 468 L 735 312" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8" />
+
+                  <path d="M 342 268 L 342 468" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="round" />
+                  <path d="M 342 268 L 342 468" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8" />
+
+                  <path d="M 412 276 L 372 172 L 295 142" fill="none" stroke="#1E293B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 412 276 L 372 172 L 295 142" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="9 7" />
+
+                  <path d="M 465 282 L 502 108 M 445 170 L 490 182" fill="none" stroke="#1E293B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 465 282 L 502 108 M 445 170 L 490 182" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="9 7" />
+                </g>
+
+                <!-- ANIMATED ROUTE TRACE OVERLAY -->
+                <path id="active-route-highlight" d="M 858 318 L 735 312 L 575 468 L 445 468" fill="none" stroke="#FACC15" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="route-flow-line" />
+
+                <!-- GOHIRA CHHAK -->
+                <g class="map-node" data-key="gohira-chhak" data-category="highway" onclick="selectLandmark('gohira-chhak')" style="cursor:pointer;">
+                  <text x="752" y="232" text-anchor="middle" font-size="14" font-weight="900" fill="#1E293B">GOHIRA</text>
+                  <text x="752" y="250" text-anchor="middle" font-size="14" font-weight="900" fill="#1E293B">CHHAK</text>
+                  <circle cx="752" cy="278" r="14" fill="url(#goldPinGrad)" stroke="#1E293B" stroke-width="2.5" filter="url(#dropShadow)" />
+                </g>
+
+                <!-- BADARAGHUNATHPUR -->
+                <g class="map-node" data-key="badaraghunathpur" data-category="villages" onclick="selectLandmark('badaraghunathpur')" style="cursor:pointer;">
+                  <text x="635" y="168" text-anchor="middle" font-size="13.5" font-weight="900" fill="#1E293B">BADARAGHUNATHPUR</text>
+                  <circle cx="635" cy="204" r="15" fill="url(#goldPinGrad)" stroke="#1E293B" stroke-width="2.5" filter="url(#dropShadow)" />
+                </g>
+
+                <!-- GITA ENG. COLLEGE -->
+                <g class="map-node" data-key="gita-college" data-category="edu-res" onclick="selectLandmark('gita-college')" style="cursor:pointer;">
+                  <ellipse cx="595" cy="368" rx="54" ry="38" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5" filter="url(#dropShadow)" />
+                  <text x="595" y="365" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">GITA</text>
+                  <text x="595" y="381" text-anchor="middle" font-size="9.5" font-weight="800" fill="#334155">ENG. COLLEGE</text>
+                </g>
+
+                <!-- JAGSARA -->
+                <g class="map-node" data-key="jagsara" data-category="villages" onclick="selectLandmark('jagsara')" style="cursor:pointer;">
+                  <text x="435" y="118" text-anchor="middle" font-size="13.5" font-weight="900" fill="#1E293B">JAGSARA</text>
+                  <circle cx="435" cy="152" r="15" fill="url(#goldPinGrad)" stroke="#1E293B" stroke-width="2.5" filter="url(#dropShadow)" />
+                </g>
+
+                <!-- DEULIAPATNA -->
+                <g class="map-node" data-key="deuliapatna" data-category="villages" onclick="selectLandmark('deuliapatna')" style="cursor:pointer;">
+                  <text x="275" y="102" text-anchor="middle" font-size="13.5" font-weight="900" fill="#1E293B">DEULIAPATNA</text>
+                  <circle cx="282" cy="138" r="15" fill="url(#goldPinGrad)" stroke="#1E293B" stroke-width="2.5" filter="url(#dropShadow)" />
+                </g>
+
+                <!-- DN HOMES -->
+                <g class="map-node" data-key="dn-homes" data-category="edu-res" onclick="selectLandmark('dn-homes')" style="cursor:pointer;">
+                  <circle cx="285" cy="212" r="40" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5" filter="url(#dropShadow)" />
+                  <text x="285" y="207" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">DN</text>
+                  <text x="285" y="226" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">HOMES</text>
+                </g>
+
+                <!-- ARISA & INFOCITY-2 -->
+                <g class="map-node" data-key="arisa" data-category="villages" onclick="selectLandmark('arisa')" style="cursor:pointer;">
+                  <text x="134" y="276" text-anchor="middle" font-size="13.5" font-weight="900" fill="#1E293B">ARISA</text>
+                  <circle cx="134" cy="306" r="13" fill="url(#goldPinGrad)" stroke="#1E293B" stroke-width="2.5" filter="url(#dropShadow)" />
+                </g>
+
+                <g class="map-node" data-key="infocity2" data-category="anchors" onclick="selectLandmark('infocity2')" style="cursor:pointer;">
+                  <rect x="102" y="330" width="64" height="190" rx="14" fill="#FDE047" stroke="#EAB308" stroke-width="2.5" filter="url(#dropShadow)" />
+                  <text x="134" y="425" text-anchor="middle" font-size="16" font-weight="900" fill="#1E293B" transform="rotate(-90 134 425)" letter-spacing="1">INFOCITY-2</text>
+                </g>
+
+                <!-- RBI DATA CENTER -->
+                <g class="map-node" data-key="rbi-dc" data-category="anchors" onclick="selectLandmark('rbi-dc')" style="cursor:pointer;">
+                  <rect x="218" y="315" width="96" height="122" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5" filter="url(#dropShadow)" />
+                  <text x="266" y="362" text-anchor="middle" font-size="21" font-weight="900" fill="#1E293B">RBI</text>
+                  <text x="266" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Data</text>
+                  <text x="266" y="403" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Center</text>
+                </g>
+
+                <!-- BAGCHI CANCER HOSPITAL -->
+                <g class="map-node" data-key="bagchi-hospital" data-category="anchors" onclick="selectLandmark('bagchi-hospital')" style="cursor:pointer;">
+                  <rect x="275" y="492" width="142" height="82" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5" filter="url(#dropShadow)" />
+                  <text x="346" y="520" text-anchor="middle" font-size="15.5" font-weight="900" fill="#1E293B">BAGCHI</text>
+                  <text x="346" y="540" text-anchor="middle" font-size="15.5" font-weight="900" fill="#1E293B">CANCER</text>
+                  <text x="346" y="559" text-anchor="middle" font-size="14.5" font-weight="800" fill="#334155">HOSPITAL</text>
+                </g>
+
+                <!-- PROJECT SITE: SUVAM KING'S VALLEY -->
+                <g class="map-node is-selected" data-key="suvam-valley" data-category="project" onclick="selectLandmark('suvam-valley')" style="cursor:pointer;">
+                  <rect x="372" y="366" width="146" height="78" rx="10" fill="url(#redHatch)" stroke="#FCA5A5" stroke-width="2.5" filter="url(#dropShadow)" />
+                  <text x="445" y="412" text-anchor="middle" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="0.8">PROJECT</text>
+
+                  <circle cx="484" cy="274" r="56" fill="#FACC15" class="beacon-ring" />
+                  <path d="M 432 325 L 432 372 L 466 336 Z" fill="url(#crimsonShield)" stroke="#FACC15" stroke-width="2.5" />
+                  <circle cx="484" cy="274" r="64" fill="url(#crimsonShield)" stroke="#FACC15" stroke-width="4" filter="url(#dropShadow)" />
+
+                  <path d="M 469 243 L 474 233 L 484 241 L 494 233 L 499 243 Z" fill="#FDE047" />
+                  <text x="484" y="264" text-anchor="middle" font-size="15.5" font-weight="900" fill="#FDE047" letter-spacing="0.4">SUVAM</text>
+                  <text x="484" y="283" text-anchor="middle" font-size="15.5" font-weight="900" fill="#FDE047" letter-spacing="0.4">KING'S</text>
+                  <text x="484" y="302" text-anchor="middle" font-size="15.5" font-weight="900" fill="#FDE047" letter-spacing="0.4">VALLEY</text>
+                </g>
+              </svg>
+
+              <!-- Floating landmark chip -->
+              <button type="button" id="map-toast" onclick="scrollToLandmarkCard()" class="absolute bottom-2.5 left-2.5 right-2.5 z-10 flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-2xl bg-emeraldDark/92 backdrop-blur text-left text-white border border-royalGold/50 shadow-xl lg:hidden">
+                <div class="min-w-0">
+                  <div id="toast-badge" class="text-[9px] font-extrabold uppercase tracking-wider text-goldBright">Central Project Site</div>
+                  <div id="toast-title" class="text-xs font-extrabold truncate">Project Site : Suvam King's Valley</div>
+                </div>
+                <span class="shrink-0 inline-flex items-center gap-1 text-[11px] font-extrabold text-goldBright">Details <i class="fa-solid fa-chevron-down text-[9px]"></i></span>
+              </button>
+            </div>
+
+            <div class="bg-[#580C0C] text-white px-4 py-3 border-t-2 border-royalGold flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 font-extrabold text-xs sm:text-sm text-goldBright">
+                <i class="fa-solid fa-location-dot text-base"></i>
+                <span>Project Site : Suvam King's Valley</span>
+              </div>
+              <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white font-bold text-[11px] transition">
+                <i class="fa-solid fa-arrow-up-right-from-square text-goldBright"></i>
+                <span>Open in Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Landmark Inspector -->
+        <div class="lg:col-span-4 space-y-4 sm:space-y-5">
+          <div id="landmark-detail-card" class="rounded-3xl bg-white p-5 sm:p-6 shadow-royal border-2 border-royalGold/40 scroll-mt-32">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span id="lm-badge" class="px-3 py-1 rounded-full bg-emeraldDeep text-goldBright text-[11px] font-extrabold uppercase tracking-wider">
+                Central Township Hub
+              </span>
+              <span id="lm-direction" class="text-xs font-bold text-slate-500">
+                Infovalley-2, Janla
+              </span>
+            </div>
+
+            <h2 id="lm-title" class="text-lg sm:text-2xl font-extrabold text-emeraldDeep">
+              Suvam King's Valley (50-Acre Integrated Township)
+            </h2>
+
+            <p id="lm-desc" class="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">
+              50-Acre Premium Integrated Township featuring Phase-1 (15 Acres), Triplex Villas on plots, Premium High-Rise Apartments, Commercial Centers, 60 ft Proposed Main Spine, 50 ft Collector Road, 40 ft Apartment Road &amp; 30 ft Internal Paver Roads.
+            </p>
+
+            <div class="mt-4 p-3.5 rounded-2xl bg-ivoryBg border border-emeraldDeep/10">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-700 mb-1">
+                <i class="fa-solid fa-route mr-1"></i> Route Connectivity Highlight
+              </div>
+              <div id="lm-route-text" class="text-xs sm:text-sm font-semibold text-emeraldDeep">
+                Direct entry via 4-Lane 150 ft Existing Road from Gohira Chhak (NH-16) and internal 60 ft / 50 ft / 30 ft road network.
+              </div>
+            </div>
+
+            <div class="mt-3 text-xs text-slate-600 font-semibold">
+              Contact: <strong class="text-emeraldDeep">Dipti Ranjan Mahapatra</strong> (Director of Business &amp; Project Development)
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4">
+              <a href="tel:+917681037392" class="press w-full min-h-[50px] inline-flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-emeraldDeep hover:bg-emeraldRich text-white font-bold text-sm transition">
+                <i class="fa-solid fa-phone text-goldBright"></i>
+                <span>Call 7681037392</span>
+              </a>
+              <a id="lm-whatsapp-btn" href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20would%20like%20to%20schedule%20a%20site%20visit%20to%20Suvam%20King%27s%20Valley%20via%20Gohira%20Chhak%20/%20Infovalley-2." target="_blank" rel="noopener noreferrer" class="press w-full min-h-[50px] inline-flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-[#1FAF53] hover:bg-[#199646] text-white font-bold text-sm transition">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+                <span>WhatsApp Visit</span>
+              </a>
+              <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press w-full min-h-[46px] inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-ivoryBg hover:bg-goldSoft text-emeraldDeep border border-emeraldDeep/20 font-extrabold text-xs transition">
+                <i class="fa-solid fa-location-dot text-royalGold"></i>
+                <span>King's Valley Site</span>
+              </a>
+              <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" class="press w-full min-h-[46px] inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-goldSoft/60 hover:bg-goldSoft text-emeraldDeep border border-royalGold/35 font-extrabold text-xs transition">
+                <i class="fa-solid fa-building text-emeraldDeep"></i>
+                <span>Office Address</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Landmark Directory -->
+          <div class="rounded-3xl bg-white p-4 sm:p-5 shadow-sm border border-emeraldDeep/10">
+            <h3 class="text-xs sm:text-sm font-extrabold text-emeraldDeep uppercase tracking-wider mb-3 flex items-center justify-between">
+              <span>All Route Map Landmarks</span>
+              <span class="text-[11px] font-semibold text-slate-400">Tap to highlight</span>
+            </h3>
+            <div id="landmark-quick-list" class="space-y-2 max-h-[320px] overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-emeraldDark text-white border-t border-royalGold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="grid md:grid-cols-12 gap-6 sm:gap-8 items-center pb-8 sm:pb-10 border-b border-white/10">
+        <div class="md:col-span-7 space-y-4">
+          <div class="inline-flex items-center py-1">
+            <canvas id="suvam-footer-logo" class="h-14 sm:h-16 w-auto max-w-[220px] sm:max-w-[260px] object-contain"></canvas>
+          </div>
+
+          <h2 class="font-royal text-xl sm:text-3xl font-extrabold text-white leading-snug">
+            Visit Odisha's First-Ever, Best-of-Its-Kind Project, located in India's No. 1 Strategic Real Estate Growth Corridor.
+          </h2>
+          <p class="text-xs sm:text-sm text-sky-100/85">
+            50-Acre Integrated Township • Yellow Zone &amp; Gharabari Plots • Infovalley-2, Janla (New Bhubaneswar)
+          </p>
+          <div class="text-xs sm:text-sm text-goldBright font-bold">
+            Contact: Dipti Ranjan Mahapatra — Director of Business and Project Development
+          </div>
+        </div>
+
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <a href="tel:+917681037392" class="press shine w-full min-h-[52px] inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-royalGold to-goldBright text-white font-extrabold text-sm sm:text-base shadow-gold-glow hover:brightness-105 transition">
+            <i class="fa-solid fa-phone-volume text-lg"></i>
+            <span>Call Dipti: +91 7681037392</span>
+          </a>
+          <a href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20am%20interested%20in%20Suvam%20King%27s%20Valley%20(50-Acre%20Integrated%20Township)%20at%20Infovalley-2%2C%20Bhubaneswar." target="_blank" rel="noopener noreferrer" class="press w-full min-h-[52px] inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-2xl bg-[#1FAF53] hover:bg-[#199646] text-white font-extrabold text-sm sm:text-base shadow-lg transition">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span>WhatsApp Dipti: 7681037392</span>
+          </a>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-white/10 hover:bg-white/20 border border-royalGold/45 text-white font-bold text-xs transition">
+              <i class="fa-solid fa-location-dot text-goldBright"></i>
+              <span>King's Valley Project Site</span>
+            </a>
+            <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" class="press w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-royalGold/20 hover:bg-royalGold/30 border border-royalGold/60 text-goldBright font-bold text-xs transition">
+              <i class="fa-solid fa-building text-white"></i>
+              <span>Registered Office Address</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sky-200/75 text-center sm:text-left">
+        <div>© 2026 Suvam Infra Projects Pvt. Ltd. • Suvam King's Valley, Infovalley-2, Janla, New Bhubaneswar.</div>
+        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <button onclick="switchPageView('overview')" class="hover:text-goldBright transition py-2">Project Overview</button>
+          <button onclick="switchPageView('corridor')" class="hover:text-goldBright transition py-2">Mega Corridor</button>
+          <button onclick="switchPageView('map')" class="hover:text-goldBright transition py-2">Interactive Route Map</button>
+          <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="hover:text-goldBright transition py-2">Project Site</a>
+          <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" class="hover:text-goldBright transition py-2">Office Address</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MOBILE BOTTOM NAVIGATION (app-style)                                  -->
+  <!-- ===================================================================== -->
+  <nav id="bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-40 pb-safe px-2.5 pt-3 bg-gradient-to-t from-emeraldDark/70 via-emeraldDark/20 to-transparent pointer-events-none" aria-label="Primary">
+    <div class="pointer-events-auto relative grid grid-cols-4 rounded-2xl bg-emeraldDark/95 backdrop-blur-xl border border-royalGold/40 shadow-2xl p-1.5">
+      <span id="bnav-indicator" class="absolute top-1.5 bottom-1.5 left-1.5 rounded-xl bg-white/10 ring-1 ring-royalGold/60 transition-transform duration-300 ease-out" style="width: calc((100% - 12px) / 4)"></span>
+      <button id="bnav-overview" onclick="switchPageView('overview'); haptic()" class="relative z-10 flex flex-col items-center justify-center gap-0.5 min-h-[54px] rounded-xl text-[10px] font-extrabold text-goldBright transition">
+        <i class="fa-solid fa-building-columns text-base"></i><span>Overview</span>
+      </button>
+      <button id="bnav-corridor" onclick="switchPageView('corridor'); haptic()" class="relative z-10 flex flex-col items-center justify-center gap-0.5 min-h-[54px] rounded-xl text-[10px] font-extrabold text-sky-200 transition">
+        <i class="fa-solid fa-city text-base"></i><span>Corridor</span>
+      </button>
+      <button id="bnav-map" onclick="switchPageView('map'); haptic()" class="relative z-10 flex flex-col items-center justify-center gap-0.5 min-h-[54px] rounded-xl text-[10px] font-extrabold text-sky-200 transition">
+        <i class="fa-solid fa-route text-base"></i><span>Route Map</span>
+      </button>
+      <button id="bnav-connect" onclick="toggleQuickActionMenu(); haptic()" aria-expanded="false" class="relative z-10 flex flex-col items-center justify-center gap-0.5 min-h-[54px] rounded-xl text-[10px] font-extrabold text-white bg-gradient-to-br from-royalGold to-goldBright shadow-gold-glow transition press">
+        <i id="bnav-connect-icon" class="fa-solid fa-headset text-base"></i><span>Connect</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- QUICK-ACTION MENU (bottom sheet on mobile, floating dock on desktop)  -->
+  <!-- ===================================================================== -->
+  <div id="quick-action-dock">
+    <div id="quick-action-backdrop" onclick="toggleQuickActionMenu(false)" class="hidden lg:hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-[2px]"></div>
+
+    <div id="quick-action-menu" class="hidden fixed z-50 left-3 right-3 bottom-[88px] lg:left-auto lg:right-6 lg:bottom-24 lg:w-[310px] rounded-3xl bg-emeraldDark/97 backdrop-blur-md border-2 border-royalGold/60 p-3.5 shadow-2xl text-white">
+      <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-white/15">
+        <div class="min-w-0 pr-2">
+          <div class="text-[10px] font-extrabold uppercase tracking-wider text-goldBright">Direct Project Desk</div>
+          <div class="text-sm font-extrabold text-white truncate">Dipti Ranjan Mahapatra</div>
+          <div class="text-[10px] text-sky-200 truncate">Director • Business &amp; Project Dev.</div>
+        </div>
+        <button type="button" onclick="toggleQuickActionMenu(false)" aria-label="Minimise contact menu" class="press shrink-0 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" title="Minimise">
+          <i class="fa-solid fa-minus text-xs"></i>
+        </button>
+      </div>
+
+      <div class="space-y-2">
+        <a href="tel:+917681037392" class="press flex items-center gap-3 p-2.5 rounded-2xl bg-emeraldDeep hover:bg-emeraldRich border border-royalGold/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-royalGold text-white flex items-center justify-center shrink-0"><i class="fa-solid fa-phone-volume text-sm"></i></div>
+          <div class="min-w-0 leading-tight">
+            <div class="text-[10px] uppercase font-bold text-goldBright">Call Directly</div>
+            <div class="text-sm font-extrabold text-white">7681037392</div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/917681037392?text=Hello%20Dipti%20Ranjan%20Mahapatra%2C%20I%20am%20interested%20in%20Suvam%20King%27s%20Valley%20(50-Acre%20Integrated%20Township)%20at%20Infovalley-2%2C%20Bhubaneswar." target="_blank" rel="noopener noreferrer" class="press flex items-center gap-3 p-2.5 rounded-2xl bg-[#1FAF53] hover:bg-[#199646] transition">
+          <div class="w-10 h-10 rounded-xl bg-white/20 text-white flex items-center justify-center shrink-0"><i class="fa-brands fa-whatsapp text-lg"></i></div>
+          <div class="min-w-0 leading-tight">
+            <div class="text-[10px] uppercase font-bold text-emerald-100">WhatsApp Chat</div>
+            <div class="text-sm font-extrabold text-white">7681037392</div>
+          </div>
+        </a>
+
+        <button type="button" onclick="toggleQuickActionMenu(false); openCallbackModal()" class="press w-full text-left flex items-center gap-3 p-2.5 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 transition">
+          <div class="w-10 h-10 rounded-xl bg-white/15 text-goldBright flex items-center justify-center shrink-0"><i class="fa-regular fa-calendar-check text-sm"></i></div>
+          <div class="min-w-0 leading-tight">
+            <div class="text-[10px] uppercase font-bold text-goldBright">Schedule</div>
+            <div class="text-sm font-extrabold text-white">Book Site Visit</div>
+          </div>
+        </button>
+
+        <a href="https://share.google/XFqklcSSEYB6ZiAs2" target="_blank" rel="noopener noreferrer" class="press flex items-center gap-3 p-2.5 rounded-2xl bg-white hover:bg-goldSoft text-emeraldDeep transition">
+          <div class="w-10 h-10 rounded-xl bg-emeraldDeep text-goldBright flex items-center justify-center shrink-0"><i class="fa-solid fa-location-dot text-sm"></i></div>
+          <div class="min-w-0 leading-tight">
+            <div class="text-[10px] uppercase font-bold text-royalGold">Project Location</div>
+            <div class="text-sm font-extrabold text-emeraldDeep">King's Valley Site Map</div>
+          </div>
+        </a>
+
+        <a href="https://maps.app.goo.gl/ryszwTKyEKqPBn679" target="_blank" rel="noopener noreferrer" class="press flex items-center gap-3 p-2.5 rounded-2xl bg-goldSoft hover:bg-amber-100 text-emeraldDeep border border-royalGold/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-royalGold text-white flex items-center justify-center shrink-0"><i class="fa-solid fa-building text-sm"></i></div>
+          <div class="min-w-0 leading-tight">
+            <div class="text-[10px] uppercase font-bold text-amber-800">Registered Office</div>
+            <div class="text-sm font-extrabold text-emeraldDeep">Suvam Office Address</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop launcher -->
+    <button type="button" id="quick-action-toggle" onclick="toggleQuickActionMenu()" aria-expanded="false" aria-label="Open Call, WhatsApp and Google Maps menu" class="hidden lg:flex fixed bottom-6 right-6 z-50 group items-center gap-2.5 pl-3.5 pr-4 py-3 rounded-full bg-emeraldDark hover:bg-emeraldDeep text-white font-extrabold text-sm shadow-2xl border-2 border-royalGold transition transform hover:scale-105">
+      <span class="w-8 h-8 rounded-full bg-gradient-to-r from-royalGold to-goldBright text-white flex items-center justify-center shadow">
+        <i id="quick-action-icon" class="fa-solid fa-bars text-sm"></i>
+      </span>
+      <span id="quick-action-label" class="tracking-wide">Connect &amp; Maps</span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SITE VISIT / CALLBACK MODAL (bottom sheet on mobile)                  -->
+  <!-- ===================================================================== -->
+  <div id="callback-modal" class="hidden fixed inset-0 z-[60] bg-black/65 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeCallbackModal()">
+    <div class="sheet-in bg-white rounded-t-3xl sm:rounded-3xl max-w-md w-full p-5 sm:p-7 shadow-2xl border-2 border-royalGold relative max-h-[92vh] overflow-y-auto pb-safe">
+      <div class="sm:hidden mx-auto mb-3 h-1.5 w-12 rounded-full bg-slate-300"></div>
+      <button onclick="closeCallbackModal()" aria-label="Close modal" class="press absolute top-4 right-4 w-11 h-11 rounded-full bg-ivoryBg hover:bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center font-bold">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="inline-flex items-center mb-3">
+        <canvas id="suvam-modal-logo" class="h-12 w-auto max-w-[180px] object-contain"></canvas>
+      </div>
+
+      <h3 class="text-xl sm:text-2xl font-extrabold text-emeraldDeep">Schedule a Site Visit</h3>
+      <p class="text-xs sm:text-sm text-slate-600 mt-1">
+        Connect directly with <strong class="text-emeraldDeep">Dipti Ranjan Mahapatra</strong> (Director of Business and Project Development) on <strong class="text-royalGold">7681037392</strong>.
+      </p>
+
+      <form onsubmit="submitSiteVisitWhatsApp(event)" class="mt-4 space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-emeraldDeep uppercase mb-1" for="visit-name">Your Name</label>
+          <input type="text" id="visit-name" required autocomplete="name" placeholder="Enter your full name" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/20 text-base sm:text-sm focus:outline-none focus:border-emeraldDeep focus:ring-2 focus:ring-royalGold/30" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emeraldDeep uppercase mb-1" for="visit-interest">Preferred Property Option</label>
+          <select id="visit-interest" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/20 text-base sm:text-sm font-semibold focus:outline-none focus:border-emeraldDeep focus:ring-2 focus:ring-royalGold/30">
+            <option value="Yellow Zone & Gharabari Residential Plot">Yellow Zone &amp; Gharabari Residential Plot</option>
+            <option value="Triplex Villa on Individual Plot">Triplex Villa on Individual Plot</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emeraldDeep uppercase mb-1" for="visit-day">Preferred Visit Day</label>
+          <input type="text" id="visit-day" placeholder="e.g., This Sunday Morning" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/20 text-base sm:text-sm focus:outline-none focus:border-emeraldDeep focus:ring-2 focus:ring-royalGold/30" />
+          <div class="flex flex-wrap gap-2 mt-2">
+            <button type="button" onclick="setVisitDay('This Sunday Morning')" class="press px-3 py-1.5 rounded-full bg-goldSoft text-emeraldDeep text-[11px] font-bold border border-royalGold/30">This Sunday</button>
+            <button type="button" onclick="setVisitDay('Tomorrow Evening')" class="press px-3 py-1.5 rounded-full bg-goldSoft text-emeraldDeep text-[11px] font-bold border border-royalGold/30">Tomorrow</button>
+            <button type="button" onclick="setVisitDay('Next Week')" class="press px-3 py-1.5 rounded-full bg-goldSoft text-emeraldDeep text-[11px] font-bold border border-royalGold/30">Next Week</button>
+          </div>
+        </div>
+
+        <div class="pt-2 grid grid-cols-1 gap-2.5">
+          <button type="submit" class="press shine w-full min-h-[52px] py-3.5 px-4 rounded-xl bg-[#1FAF53] hover:bg-[#199646] text-white font-extrabold text-sm flex items-center justify-center gap-2 shadow-md transition">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>WhatsApp Dipti (7681037392)</span>
+          </button>
+          <a href="tel:+917681037392" class="press w-full min-h-[50px] py-3 px-4 rounded-xl bg-emeraldDeep hover:bg-emeraldRich text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+            <i class="fa-solid fa-phone text-goldBright"></i>
+            <span>Call Dipti: +91 7681037392</span>
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT                                                            -->
+  <!-- ===================================================================== -->
+  <script>
+    /* ---------- Helpers ---------- */
+    const $ = (id) => document.getElementById(id);
+    const haptic = (ms = 8) => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
+    const isMobileView = () => window.innerWidth < 768;
+    const fmtIN = (n) => Math.round(n).toLocaleString('en-IN');
+
+    /* ---------- Scroll reveal, stagger, count-up ---------- */
+    const revealIO = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+    function applyStagger() {
+      document.querySelectorAll('[data-stagger]').forEach((c) => {
+        [...c.children].forEach((ch, i) => {
+          if (!ch.classList.contains('reveal')) { ch.classList.add('reveal'); ch.style.setProperty('--d', (i % 6) * 70 + 'ms'); }
+        });
+      });
+    }
+    function observeReveals() {
+      document.querySelectorAll('.reveal:not(.in)').forEach((el) => {
+        if (!el.dataset.obs) { el.dataset.obs = '1'; revealIO.observe(el); }
+      });
+      document.querySelectorAll('[data-count]:not([data-counted])').forEach((el) => {
+        if (!el.dataset.cobs) { el.dataset.cobs = '1'; countIO.observe(el); }
+      });
+    }
+    const countIO = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target; countIO.unobserve(el); el.dataset.counted = '1';
+        const end = parseFloat(el.dataset.count), pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+        const dur = 1400, t0 = performance.now();
+        const step = (t) => {
+          const p = Math.min(1, (t - t0) / dur), eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = pre + fmtIN(end * eased) + suf;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.4 });
+
+    /* ---------- Carousel dots ---------- */
+    function bindDots(scrollerId, dotsId, onChange) {
+      const sc = $(scrollerId), dt = $(dotsId);
+      if (!sc || !dt) return;
+      const n = sc.children.length;
+      dt.innerHTML = Array.from({ length: n }, (_, i) => `<span class="dot" data-i="${i}"></span>`).join('');
+      const upd = () => {
+        const first = sc.children[0]; if (!first) return;
+        const gap = parseFloat(getComputedStyle(sc).columnGap || getComputedStyle(sc).gap || 0) || 0;
+        const step = first.getBoundingClientRect().width + gap;
+        const i = Math.min(n - 1, Math.max(0, Math.round(sc.scrollLeft / step)));
+        dt.querySelectorAll('.dot').forEach((d, k) => d.classList.toggle('on', k === i));
+        if (onChange) onChange(i, n);
+      };
+      sc.onscroll = () => requestAnimationFrame(upd);
+      dt.querySelectorAll('.dot').forEach((d) => d.addEventListener('click', () => {
+        const first = sc.children[0]; if (!first) return;
+        const gap = parseFloat(getComputedStyle(sc).columnGap || getComputedStyle(sc).gap || 0) || 0;
+        sc.scrollTo({ left: d.dataset.i * (first.getBoundingClientRect().width + gap), behavior: 'smooth' });
+      }));
+      upd();
+    }
+
+    /* ---------- Scroll progress + parallax ---------- */
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        $('scroll-progress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        document.querySelectorAll('[data-parallax]').forEach((el) => {
+          el.style.transform = `translate3d(0, ${window.scrollY * parseFloat(el.dataset.parallax)}px, 0)`;
+        });
+        ticking = false;
+      });
+    }, { passive: true });
+
+    /* ---------- Button ripple ---------- */
+    document.addEventListener('pointerdown', (e) => {
+      const t = e.target.closest('.press'); if (!t) return;
+      const r = t.getBoundingClientRect();
+      if (getComputedStyle(t).position === 'static') t.style.position = 'relative';
+      t.style.overflow = t.style.overflow || 'hidden';
+      const s = Math.max(r.width, r.height) / 4;
+      const d = document.createElement('span');
+      d.className = 'ripple-fx';
+      d.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
+      t.appendChild(d); setTimeout(() => d.remove(), 600);
+    }, { passive: true });
+
+    /* ---------- Dossier tabs (with swipe) ---------- */
+    const dossierOrder = ['roads', 'legal', 'pricing', 'infovalley', 'timeline'];
+    let currentDossier = 'roads';
+    function switchDossierTab(tabKey) {
+      currentDossier = tabKey;
+      document.querySelectorAll('.dossier-tab-btn').forEach((btn) => {
+        const on = btn.dataset.tab === tabKey;
+        btn.classList.toggle('bg-emeraldDeep', on); btn.classList.toggle('text-white', on); btn.classList.toggle('shadow-sm', on);
+        btn.classList.toggle('bg-white', !on); btn.classList.toggle('text-emeraldDeep', !on);
+        btn.classList.toggle('font-extrabold', on); btn.classList.toggle('font-bold', !on);
+        if (on) btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      });
+      document.querySelectorAll('.dossier-panel').forEach((p) => { p.classList.add('hidden'); p.classList.remove('panel-in'); });
+      const active = $(`dossier-panel-${tabKey}`);
+      if (active) { active.classList.remove('hidden'); void active.offsetWidth; active.classList.add('panel-in'); }
+    }
+    (function bindDossierSwipe() {
+      const el = $('dossier-panels'); let sx = 0, sy = 0;
+      el.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+      el.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 60 && Math.abs(dy) < 45) {
+          const i = dossierOrder.indexOf(currentDossier);
+          const n = dx < 0 ? Math.min(dossierOrder.length - 1, i + 1) : Math.max(0, i - 1);
+          if (n !== i) { switchDossierTab(dossierOrder[n]); haptic(); }
+        }
+      }, { passive: true });
+    })();
+
+    /* ---------- Corridor projects ---------- */
+    const corridorProjects = [
+      { name: "Bagchi–Sri Shankara Cancer Centre (Cancer Hospital)", status: "Operational", statusClass: "bg-emerald-100 text-emerald-800 border-emerald-300", sectors: ["operational", "healthcare"], area: "20–22 acres", investment: "₹410 crore (reported)", employment: "Not publicly verified", commenced: "Inaugurated (15 Feb 2024)", completion: "Operational (ongoing)", impact: ["Healthcare jobs", "Support services", "Rental demand", "Better road connectivity"] },
+      { name: "RBI Data Centre", status: "Inaugurated / Upcoming", statusClass: "bg-sky-100 text-sky-800 border-sky-300", sectors: ["operational", "tech"], area: "18.55 acres", investment: "₹169 crore (reported)", employment: "Not publicly verified", commenced: "Foundation (22 Mar 2023)", completion: "Inauguration (25 Oct 2026) by PM Modi", impact: ["Strategic national asset", "Tech & security jobs", "Boosts city's digital image", "Long-term growth"] },
+      { name: "Infovalley IT & ESDM Park", status: "Phased Development", statusClass: "bg-indigo-100 text-indigo-800 border-indigo-300", sectors: ["operational", "tech"], area: "613 acres (planned)", investment: "₹18,000 crore (historical investment prospectus)", employment: "12,000 (projected in historical prospectus)", commenced: "Phased development", completion: "Phased (ongoing)", impact: ["IT & electronics jobs", "Ancillary businesses", "Housing & retail demand", "Strong long-term growth"] },
+      { name: "Homi Bhabha Cancer Hospital (Tata Memorial Centre)", status: "Under Construction", statusClass: "bg-amber-100 text-amber-800 border-amber-300", sectors: ["healthcare"], area: "Area to verify", investment: "Cost to verify", employment: "Not verified", commenced: "Under construction", completion: "To be commissioned (phase-wise)", impact: ["Healthcare & research jobs", "Support services", "Housing demand", "Improved medical ecosystem"] },
+      { name: "SiCSem Semiconductor Project", status: "Proposed / Approved", statusClass: "bg-purple-100 text-purple-800 border-purple-300", sectors: ["tech"], area: "21.889 acres", investment: "₹3,406.25 crore (proposed)", employment: "1,270 (projected)", commenced: "Approved (proposal)", completion: "Commissioning to be confirmed", impact: ["High-tech manufacturing", "Skilled employment", "Supplier ecosystem", "Boosts export & innovation"] },
+      { name: "3D Glass Solutions Advanced Packaging Unit", status: "Upcoming", statusClass: "bg-sky-100 text-sky-800 border-sky-300", sectors: ["tech"], area: "To verify", investment: "To verify", employment: "To verify", commenced: "Groundbreaking (19 Apr 2026)", completion: "To be commissioned (to be confirmed)", impact: ["Electronics manufacturing", "Skilled & technical jobs", "Supply chain growth", "Global investment appeal"] },
+      { name: "Adani Proposed Data Centre", status: "Proposed", statusClass: "bg-slate-100 text-slate-800 border-slate-300", sectors: ["tech"], area: "To verify", investment: "₹800 crore (proposed)", employment: "Not verified", commenced: "Proposal reported (2026)", completion: "To be confirmed", impact: ["Data & cloud services", "Tech employment (expected)", "Digital economy boost", "Regional development"] }
+    ];
+
+    function renderCorridorProjects(sector = 'all') {
+      const grid = $('corridor-projects-grid'); if (!grid) return;
+      const filtered = corridorProjects.filter((p) => sector === 'all' || p.sectors.includes(sector));
+      grid.scrollLeft = 0;
+      grid.innerHTML = filtered.map((proj, idx) => `
+        <div class="reveal lift snap-center shrink-0 w-[86%] md:w-auto rounded-3xl bg-white p-5 sm:p-6 shadow-sm hover:shadow-royal border border-emeraldDeep/10 flex flex-col justify-between" style="--d:${(idx % 6) * 70}ms">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-3">
+              <span class="text-xs font-extrabold text-amber-700">ANCHOR 0${idx + 1}</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold border ${proj.statusClass}">${proj.status}</span>
+            </div>
+            <h3 class="font-extrabold text-emeraldDeep text-base sm:text-lg leading-snug">${proj.name}</h3>
+            <div class="mt-4 grid grid-cols-2 gap-2 text-xs">
+              <div class="p-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/10"><span class="text-slate-500 block text-[10px] uppercase font-bold">Project Area</span><strong class="text-emeraldDeep">${proj.area}</strong></div>
+              <div class="p-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/10"><span class="text-slate-500 block text-[10px] uppercase font-bold">Investment</span><strong class="text-emeraldDeep">${proj.investment}</strong></div>
+              <div class="p-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/10"><span class="text-slate-500 block text-[10px] uppercase font-bold">Employment</span><strong class="text-emeraldDeep">${proj.employment}</strong></div>
+              <div class="p-2.5 rounded-xl bg-ivoryBg border border-emeraldDeep/10"><span class="text-slate-500 block text-[10px] uppercase font-bold">Commenced</span><strong class="text-emeraldDeep">${proj.commenced}</strong></div>
+            </div>
+            <div class="mt-2.5 p-2.5 rounded-xl bg-goldSoft/60 border border-royalGold/30 text-xs">
+              <span class="text-amber-800 font-bold">Completion / Operation: </span>
+              <span class="font-semibold text-emeraldDeep">${proj.completion}</span>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100">
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 mb-2">Impact on Economy &amp; Growth</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${proj.impact.map((tag) => `<span class="px-2.5 py-1 rounded-lg bg-emeraldDeep/5 text-emeraldDeep font-semibold text-[11px]">• ${tag}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+      bindDots('corridor-projects-grid', 'corridor-dots', (i, n) => { const c = $('corridor-counter'); if (c) c.textContent = `${i + 1} / ${n}`; });
+      observeReveals();
+      requestAnimationFrame(() => grid.querySelectorAll('.reveal').forEach((el, i) => { if (i < 2) el.classList.add('in'); }));
+    }
+
+    function filterCorridorSector(sector) {
+      document.querySelectorAll('.corridor-sec-btn').forEach((btn) => {
+        const on = btn.dataset.sector === sector;
+        btn.classList.toggle('bg-emeraldDeep', on); btn.classList.toggle('text-white', on);
+        btn.classList.toggle('bg-ivoryBg', !on); btn.classList.toggle('text-emeraldDeep', !on);
+        btn.classList.toggle('font-extrabold', on); btn.classList.toggle('font-bold', !on);
+      });
+      renderCorridorProjects(sector); haptic();
+    }
+
+    /* ---------- Growth pillars ---------- */
+    const growthPillars = [
+      { icon: 'fa-trophy', title: 'No.1 City in India in Real Estate Growth due to GCCs (Infosys, TCS, Wipro, Deloitte) & IT Parks', tag: 'National Growth Leader' },
+      { icon: 'fa-network-wired', title: 'Infovalley-2 (1,200-Acre Ecosystem) – Major Growth Driver', tag: '1,200-Acre Tech Hub' },
+      { icon: 'fa-server', title: 'RBI Data Center & Wider IT Ecosystem', tag: 'Institutional Anchor' },
+      { icon: 'fa-hospital', title: 'Bagchi Cancer Hospital & AIIMS (8 Km)', tag: 'Healthcare Corridor' },
+      { icon: 'fa-medal', title: 'Proposed International-Standard Sports Complex ₹1,001 Cr (150 Acres)', tag: '₹1,001 Cr Sports Infra' },
+      { icon: 'fa-city', title: 'BDA-Surbana Jurong International Standard Township (800 Acres)', tag: '800-Acre Master Plan' },
+      { icon: 'fa-road', title: 'Superior Connectivity (60 ft, 50 ft, 40 ft Blacktop Roads) & 6-Lane RRR (₹8,500 Cr)', tag: '₹8,500 Cr 6-Lane RRR' },
+      { icon: 'fa-building-user', title: 'Integrated Development: Duplexes, Apartments, Commercial & Modern Amenities', tag: '50-Acre Township' }
+    ];
+
+    function renderPillars() {
+      $('pillars-grid').innerHTML = growthPillars.map((item, idx) => `
+        <div class="reveal group lift press snap-center shrink-0 w-[78%] sm:w-auto rounded-3xl bg-white p-5 sm:p-6 shadow-sm hover:shadow-royal border border-emeraldDeep/10 hover:border-royalGold flex flex-col justify-between" style="--d:${(idx % 4) * 80}ms">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-emeraldDeep text-goldBright flex items-center justify-center text-lg group-hover:scale-110 group-hover:rotate-6 transition">
+                <i class="fa-solid ${item.icon}"></i>
+              </div>
+              <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-goldSoft text-amber-800 border border-royalGold/30 text-right">0${idx + 1} • ${item.tag}</span>
+            </div>
+            <h3 class="font-extrabold text-emeraldDeep text-base leading-snug">${item.title}</h3>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-emeraldRich">
+            <span>Infovalley-2 Catalyst</span>
+            <i class="fa-solid fa-arrow-trend-up text-amber-600"></i>
+          </div>
+        </div>
+      `).join('');
+      bindDots('pillars-grid', 'pillars-dots');
+    }
+
+    /* ---------- Appreciation scenarios, chart, scrubber ---------- */
+    const years = [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035];
+    const scenarios = {
+      suvam: { label: "9-YEAR PROJECT POTENTIAL (SUVAM KING'S VALLEY @ 24% p.a.)", cagr: 0.24, values: [3200, 3968, 4920, 6101, 7565, 9381, 11633, 14425, 17886, 22179], barGradient: 'from-emerald-500 to-emerald-400', finalGradient: 'from-amber-500 to-goldBright', stroke: '#FF8C3B' },
+      corridor: { label: "JANLA – INFOVALLEY-2 GROWTH CORRIDOR (@ 18% p.a. — ₹14,193/sq.ft. by 2035)", cagr: 0.18, values: [3200, 3776, 4456, 5258, 6204, 7321, 8639, 10194, 12029, 14193], barGradient: 'from-teal-500 to-emerald-400', finalGradient: 'from-emerald-400 to-teal-300', stroke: '#6EE7B7' },
+      conservative: { label: "CONSERVATIVE MARKET BENCHMARK (@ 14% p.a. — ₹10,406/sq.ft. by 2035)", cagr: 0.14, values: [3200, 3648, 4159, 4741, 5405, 6161, 7024, 8007, 9128, 10406], barGradient: 'from-sky-500 to-sky-400', finalGradient: 'from-sky-400 to-cyan-300', stroke: '#7DD3FC' }
+    };
+
+    let currentScenarioKey = 'suvam';
+    let selectedPlotSqFt = 1500;
+    let selectedYearIdx = 4;
+    let chartRevealed = false;
+
+    function selectScenario(key) {
+      currentScenarioKey = key; haptic();
+      ['conservative', 'corridor', 'suvam'].forEach((k) => {
+        const card = $(`card-scenario-${k}`), on = k === key;
+        card.classList.toggle('border-goldBright', on); card.classList.toggle('bg-white/15', on); card.classList.toggle('shadow-gold-glow', on);
+        card.classList.toggle('border-white/15', !on);
+      });
+      renderGrowthChart(true); updatePlotCalculation();
+      if (isMobileView()) $('chart-heading').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function setYear(i) {
+      selectedYearIdx = i; $('year-slider').value = i; haptic(4);
+      renderGrowthChart(false); updatePlotCalculation();
+    }
+
+    function renderSpark(data) {
+      const svg = $('mobile-spark'); if (!svg) return;
+      const W = 320, x0 = 18, x1 = 302, yb = 128, yt = 26, max = 22179;
+      const pts = data.values.map((v, i) => [x0 + (i * (x1 - x0)) / 9, yb - (v / max) * (yb - yt)]);
+      const line = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
+      const area = line + ` L ${x1} ${yb} L ${x0} ${yb} Z`;
+      const sel = pts[selectedYearIdx];
+      const labelX = Math.min(Math.max(sel[0], 52), W - 52);
+      svg.innerHTML = `
+        <defs><linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${data.stroke}" stop-opacity=".45"/><stop offset="100%" stop-color="${data.stroke}" stop-opacity="0"/></linearGradient></defs>
+        <path d="${area}" fill="url(#sparkFill)"/>
+        <path d="${line}" fill="none" stroke="${data.stroke}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:${chartRevealed ? 0 : 1};transition:stroke-dashoffset 1.2s ease"/>
+        <line x1="${sel[0]}" y1="${sel[1]}" x2="${sel[0]}" y2="${yb}" stroke="${data.stroke}" stroke-dasharray="3 4" stroke-opacity=".7"/>
+        ${pts.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="${i === selectedYearIdx ? 7 : 3.5}" fill="${i === selectedYearIdx ? '#fff' : data.stroke}" stroke="${data.stroke}" stroke-width="${i === selectedYearIdx ? 3.5 : 0}"/><circle cx="${p[0]}" cy="${p[1]}" r="15" fill="transparent" onclick="setYear(${i})" style="cursor:pointer"/>`).join('')}
+        <g transform="translate(${labelX},${Math.max(14, sel[1] - 20)})"><rect x="-46" y="-12" width="92" height="20" rx="10" fill="#FF8C3B"/><text text-anchor="middle" y="2" font-size="10.5" font-weight="800" fill="#061C33">₹${fmtIN(data.values[selectedYearIdx])}</text></g>
+        ${[0, 4, 9].map((i) => `<text x="${pts[i][0]}" y="148" text-anchor="middle" font-size="10" font-weight="700" fill="#9CC4EA">${years[i]}</text>`).join('')}
+      `;
+    }
+
+    function renderGrowthChart(animate = true) {
+      const data = scenarios[currentScenarioKey];
+      $('chart-heading').textContent = data.label;
+      const container = $('growth-bars-container'), mobileGrid = $('mobile-growth-grid'), maxVal = 22179;
+      const live = chartRevealed || !animate;
+      const targetH = (val) => Math.max(16, Math.round((val / maxVal) * 100));
+
+      container.innerHTML = data.values.map((val, idx) => {
+        const yr = years[idx], isLast = idx === data.values.length - 1, isSel = idx === selectedYearIdx;
+        const gradClass = isLast ? data.finalGradient : data.barGradient;
+        return `
+          <button type="button" onclick="setYear(${idx})" class="flex flex-col items-center justify-end h-full group focus:outline-none">
+            <div class="mb-2 px-1.5 py-1 rounded-lg ${isLast ? 'bg-goldBright text-emeraldDark font-extrabold scale-105' : isSel ? 'bg-white text-emeraldDark font-extrabold' : 'bg-white/10 text-white font-bold'} text-[10px] sm:text-xs text-center shadow-sm whitespace-nowrap transition">
+              ₹${val.toLocaleString('en-IN')}<span class="block text-[9px] font-normal opacity-85">/sq. ft.</span>
+            </div>
+            <div data-h="${targetH(val)}" style="height:${live ? targetH(val) : 0}%" class="w-full max-w-[54px] rounded-t-xl bg-gradient-to-t ${gradClass} chart-bar-transition relative shadow-lg border-t border-white/40 ${isSel ? 'ring-2 ring-white/80' : 'group-hover:brightness-110'}">
+              <div class="w-2.5 h-2.5 rounded-full bg-goldBright border-2 border-emeraldDark absolute -top-1.5 left-1/2 -translate-x-1/2"></div>
+            </div>
+            <div class="mt-2 w-full text-center py-1 rounded-lg ${isLast ? 'bg-goldBright text-emeraldDark font-extrabold' : isSel ? 'bg-white text-emeraldDark font-extrabold' : 'bg-emeraldDeep text-emerald-100 font-bold'} text-xs">${yr}</div>
+          </button>`;
+      }).join('');
+
+      mobileGrid.innerHTML = data.values.map((val, idx) => {
+        const yr = years[idx], isLast = idx === data.values.length - 1, isSel = idx === selectedYearIdx;
+        const widthPct = Math.max(18, Math.round((val / maxVal) * 100));
+        return `
+          <button type="button" onclick="setYear(${idx})" class="press text-left p-3 rounded-2xl ${isLast ? 'bg-gradient-to-br from-amber-500/25 to-royalGold/20 border border-goldBright' : isSel ? 'bg-white/15 border border-white/60' : 'bg-white/5 border border-white/10'}">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="px-2 py-0.5 rounded-md ${isLast ? 'bg-goldBright text-emeraldDark font-extrabold' : 'bg-emeraldDeep text-emerald-100 font-bold'}">${yr}</span>
+              <span class="font-extrabold ${isLast ? 'text-goldBright' : 'text-white'}">₹${val.toLocaleString('en-IN')}</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-emeraldDeep overflow-hidden">
+              <div data-w="${widthPct}" style="width:${live ? widthPct : 0}%;transition:width .9s cubic-bezier(.22,1,.36,1)" class="h-full rounded-full ${isLast ? 'bg-goldBright' : 'bg-emerald-400'}"></div>
+            </div>
+            <div class="text-[10px] text-emerald-200/80 mt-1 text-right">per sq. ft.</div>
+          </button>`;
+      }).join('');
+
+      renderSpark(data);
+
+      if (animate && !live) return;
+      if (animate) {
+        container.querySelectorAll('[data-h]').forEach((b) => { b.style.height = '0%'; });
+        mobileGrid.querySelectorAll('[data-w]').forEach((b) => { b.style.width = '0%'; });
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          container.querySelectorAll('[data-h]').forEach((b) => { b.style.height = b.dataset.h + '%'; });
+          mobileGrid.querySelectorAll('[data-w]').forEach((b) => { b.style.width = b.dataset.w + '%'; });
+        }));
+      }
+    }
+
+    function formatIndianCurrency(rupees) {
+      if (rupees >= 10000000) return '₹' + (rupees / 10000000).toFixed(2) + ' Cr';
+      return '₹' + (rupees / 100000).toFixed(2) + ' Lakhs';
+    }
+
+    function selectPlotSize(sqFt) {
+      selectedPlotSqFt = sqFt; haptic();
+      document.querySelectorAll('.plot-size-btn').forEach((btn) => {
+        const on = parseInt(btn.dataset.size, 10) === sqFt;
+        btn.classList.toggle('bg-royalGold', on); btn.classList.toggle('border-royalGold', on);
+        btn.classList.toggle('bg-emeraldDeep', !on); btn.classList.toggle('border-white/15', !on);
+      });
+      updatePlotCalculation();
+    }
+
+    function updatePlotCalculation() {
+      const data = scenarios[currentScenarioKey], v = data.values;
+      $('calc-entry-val').textContent = formatIndianCurrency(selectedPlotSqFt * v[0]);
+      $('calc-2035-val').textContent = formatIndianCurrency(selectedPlotSqFt * v[v.length - 1]);
+      const yv = v[selectedYearIdx];
+      $('calc-year-label').textContent = `Indicative Value in ${years[selectedYearIdx]}`;
+      $('calc-year-val').textContent = formatIndianCurrency(selectedPlotSqFt * yv);
+      $('calc-year-mult').textContent = (yv / v[0]).toFixed(1) + 'X';
+      $('scrub-year-label').textContent = `${years[selectedYearIdx]} • ₹${fmtIN(yv)} / sq. ft.`;
+      $('year-slider').style.setProperty('--p', (selectedYearIdx / 9) * 100 + '%');
+    }
+
+    $('year-slider').addEventListener('input', (e) => {
+      selectedYearIdx = parseInt(e.target.value, 10);
+      renderGrowthChart(false); updatePlotCalculation();
+    });
+
+    new IntersectionObserver((es, o) => {
+      if (es[0].isIntersecting) { chartRevealed = true; renderGrowthChart(true); o.disconnect(); }
+    }, { threshold: 0.18 }).observe($('growth-section'));
+
+    /* ---------- Route map: data ---------- */
+    const mapLandmarks = {
+      'suvam-valley': { title: "Project Site : Suvam King's Valley", badge: "Central Project Site", category: "project", direction: "Infovalley-2, Janla (New Bhubaneswar)", desc: "50-Acre Integrated Township (Phase-1: 15 Acres) positioned right between RBI Data Center, Bagchi Cancer Hospital, DN Homes, GITA Eng. College & Infocity-2.", routeText: "Direct approach from NH-16 via Gohira Chhak onto the main east-west connector road straight to Suvam King's Valley Project Site.", routePath: "M 858 318 L 735 312 L 575 468 L 445 468", focus: [450, 360] },
+      'gohira-chhak': { title: "GOHIRA CHHAK", badge: "Primary NH-16 Junction", category: "highway", direction: "West of NH-16 Highway", desc: "Primary highway junction just west of NH-16 where the main approach road branches directly toward GITA Eng. College and Suvam King's Valley.", routeText: "Turn West from NH-16 at Gohira Chhak → pass GITA Eng. College → arrive at Suvam King's Valley Project Site.", routePath: "M 858 318 L 735 312 L 575 468 L 445 468", focus: [700, 340] },
+      'nh16': { title: "NH-16 (Kolkata ↑ / Chennai ↓)", badge: "National Highway 16", category: "highway", direction: "Eastern Highway Corridor", desc: "Major 6-lane national highway connecting Kolkata (North ↑) and Chennai (South ↓) with direct turn-off at Gohira Chhak.", routeText: "Exit NH-16 at Gohira Chhak and follow the main connector road west to Suvam King's Valley.", routePath: "M 858 110 L 858 318 L 735 312 L 575 468 L 445 468", focus: [800, 320] },
+      'approach-roads': { title: "Schematic Approach & Connector Road Grid", badge: "Multi-Point Connectivity", category: "highway", direction: "NH-16 ↔ Project ↔ Infocity-2", desc: "Dual east-west connector roads and north-south link roads connecting NH-16, Gohira Chhak, Bagchi Cancer Hospital, RBI Data Center, Infocity-2, Deuliapatna & Jagsara.", routeText: "60 ft Main Spine, 50 ft Collector, 40 ft Apartment Road & 30 ft Internal Paver Roads inside the township.", routePath: "M 818 318 L 555 292 L 342 268 L 342 468 L 575 468 L 735 312", focus: [500, 380] },
+      'gita-college': { title: "GITA ENG. COLLEGE", badge: "Educational Landmark", category: "edu-res", direction: "East of Project along Approach Road", desc: "GITA Engineering College situated south of the main connector road between Gohira Chhak and Suvam King's Valley.", routeText: "Located directly along the Gohira Chhak – Suvam King's Valley approach corridor.", routePath: "M 735 312 L 555 292 L 445 366", focus: [595, 340] },
+      'bagchi-hospital': { title: "BAGCHI CANCER HOSPITAL", badge: "750-Bedded Healthcare Hub", category: "anchors", direction: "South of RBI & Suvam King's Valley", desc: "Bagchi-Sri Shankara Cancer Centre & Research Institute located immediately south of the horizontal road opposite Suvam King's Valley and RBI Data Center.", routeText: "Just ~400 metres from Suvam King's Valley across the southern horizontal road.", routePath: "M 346 492 L 346 468 L 445 468 L 445 444", focus: [390, 480] },
+      'rbi-dc': { title: "RBI Data Center", badge: "Adjacent Institutional Anchor", category: "anchors", direction: "Immediately West of Project", desc: "Reserve Bank of India Data Center & Cybersecurity Training Institute positioned immediately west of Suvam King's Valley across the vertical road.", routeText: "Separated from Suvam King's Valley solely by the central vertical connector road.", routePath: "M 314 375 L 342 375 L 342 405 L 372 405", focus: [330, 390] },
+      'infocity2': { title: "INFOCITY-2", badge: "Mega IT & ESDM Hub", category: "anchors", direction: "Western IT Corridor (Below Arisa)", desc: "Infocity-2 IT & Electronics ecosystem anchoring the western corridor below Arisa, linked via both upper and lower east-west roads.", routeText: "Connected straight to Suvam King's Valley via the upper & lower horizontal connector roads.", routePath: "M 188 468 L 342 468 L 445 468 L 445 444", focus: [250, 440] },
+      'dn-homes': { title: "DN HOMES", badge: "Premium Residential Neighbour", category: "edu-res", direction: "North-West of Project", desc: "DN Homes / DN Fairy Tale high-rise residential development located north-west of Suvam King's Valley.", routeText: "Connected via the north-western road branch to the main east-west spine.", routePath: "M 285 252 L 412 276 L 412 366", focus: [330, 250] },
+      'arisa': { title: "ARISA", badge: "Locality Pin", category: "villages", direction: "North of Infocity-2", desc: "Arisa village marker located directly north of the Infocity-2 vertical block on the western loop.", routeText: "Connected via the western loop road into the upper east-west spine.", routePath: "M 134 306 L 188 260 L 342 268 L 342 366", focus: [210, 300] },
+      'deuliapatna': { title: "DEULIAPATNA", badge: "Locality Pin", category: "villages", direction: "North-West Branch", desc: "Deuliapatna village pin positioned at the north-western road terminus above DN Homes.", routeText: "Follow the north-west branch road south-east directly to Suvam King's Valley.", routePath: "M 282 138 L 372 172 L 412 276 L 412 366", focus: [340, 220] },
+      'jagsara': { title: "JAGSARA", badge: "Locality Pin", category: "villages", direction: "North of Central Junction", desc: "Jagsara village pin located along the northern branch road directly north of Suvam King's Valley.", routeText: "Follow the northern road southbound straight to Suvam King's Valley.", routePath: "M 435 152 L 465 282 L 445 366", focus: [445, 230] },
+      'badaraghunathpur': { title: "BADARAGHUNATHPUR", badge: "Locality Pin", category: "villages", direction: "North-East Sector", desc: "Badaraghunathpur village pin located north of the main road between Jagsara and Gohira Chhak.", routeText: "Connects south onto the Gohira Chhak – Suvam King's Valley main road.", routePath: "M 635 204 L 635 300 L 555 292 L 445 366", focus: [590, 270] }
+    };
+
+    /* ---------- Route map: pan / pinch / zoom engine ---------- */
+    const MAP_W = 960, MAP_H = 680;
+    const mapSvg = $('route-map-svg');
+    let view = { cx: 480, cy: 340, w: MAP_W };
+    let mapReady = false, dragMoved = false, activeLandmark = 'suvam-valley';
+
+    function mapAspect() { const r = mapSvg.getBoundingClientRect(); return (r.width && r.height) ? r.height / r.width : MAP_H / MAP_W; }
+    function clampView(v) {
+      v.w = Math.min(1000, Math.max(230, v.w));
+      v.cx = Math.min(MAP_W + 40, Math.max(-40, v.cx));
+      v.cy = Math.min(MAP_H + 40, Math.max(-40, v.cy));
+      return v;
+    }
+    function applyView() {
+      clampView(view);
+      const h = view.w * mapAspect();
+      mapSvg.setAttribute('viewBox', `${(view.cx - view.w / 2).toFixed(1)} ${(view.cy - h / 2).toFixed(1)} ${view.w.toFixed(1)} ${h.toFixed(1)}`);
+      const zoomed = view.w < 900;
+      mapSvg.style.touchAction = zoomed ? 'none' : 'pan-y';
+      const b = $('map-zoom-badge'); if (b) b.textContent = Math.round((MAP_W / view.w) * 100) + '%';
+    }
+    function animateView(target, ms = 550) {
+      const from = { ...view }, t0 = performance.now();
+      const ease = (p) => 1 - Math.pow(1 - p, 3);
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / ms), e = ease(p);
+        view.cx = from.cx + (target.cx - from.cx) * e; view.cy = from.cy + (target.cy - from.cy) * e; view.w = from.w + (target.w - from.w) * e;
+        applyView(); if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+    function defaultView() { return isMobileView() ? { cx: 470, cy: 340, w: 560 } : { cx: 480, cy: 340, w: MAP_W }; }
+    function fitMap() { animateView({ cx: 480, cy: 340, w: MAP_W }); haptic(); }
+    function zoomMap(delta) {
+      const factor = delta > 0 ? 1 / 1.3 : 1.3;
+      animateView({ cx: view.cx, cy: view.cy, w: Math.min(1000, Math.max(230, view.w * factor)) }, 280); haptic(4);
+    }
+    function resetMapZoom() {
+      filterMapCategory('all');
+      selectLandmark('suvam-valley', { focus: false });
+      animateView(defaultView()); haptic();
+    }
+    function focusLandmark(key) {
+      const lm = mapLandmarks[key]; if (!lm || !lm.focus) return;
+      animateView({ cx: lm.focus[0], cy: lm.focus[1], w: isMobileView() ? 400 : Math.min(view.w, 680) });
+    }
+
+    (function bindMapGestures() {
+      const pts = new Map(); let lastDist = 0, start = null;
+      const dist = () => { const a = [...pts.values()]; return Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); };
+      const mid = () => { const a = [...pts.values()]; return { x: (a[0].x + a[1].x) / 2, y: (a[0].y + a[1].y) / 2 }; };
+      function zoomAround(px, py, factor) {
+        const r = mapSvg.getBoundingClientRect(), h = view.w * mapAspect();
+        const fx = (px - r.left) / r.width, fy = (py - r.top) / r.height;
+        const wx = view.cx - view.w / 2 + fx * view.w, wy = view.cy - h / 2 + fy * h;
+        const nw = Math.min(1000, Math.max(230, view.w * factor)), nh = nw * mapAspect();
+        view.w = nw; view.cx = wx - fx * nw + nw / 2; view.cy = wy - fy * nh + nh / 2; applyView();
+      }
+      mapSvg.addEventListener('pointerdown', (e) => {
+        pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); start = { x: e.clientX, y: e.clientY };
+        dragMoved = false; if (pts.size === 2) lastDist = dist();
+        const hint = $('map-hint'); if (hint) hint.style.display = 'none';
+      });
+      mapSvg.addEventListener('pointermove', (e) => {
+        if (!pts.has(e.pointerId)) return;
+        const prev = pts.get(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (pts.size === 1) {
+          if (!dragMoved && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 6) dragMoved = true;
+          if (dragMoved) {
+            const r = mapSvg.getBoundingClientRect(), h = view.w * mapAspect();
+            view.cx -= ((e.clientX - prev.x) / r.width) * view.w; view.cy -= ((e.clientY - prev.y) / r.height) * h; applyView();
+          }
+        } else if (pts.size === 2) {
+          const d = dist(), m = mid(); if (lastDist) zoomAround(m.x, m.y, lastDist / d); lastDist = d; dragMoved = true;
+        }
+      });
+      const end = (e) => { pts.delete(e.pointerId); lastDist = 0; };
+      mapSvg.addEventListener('pointerup', end); mapSvg.addEventListener('pointercancel', end); mapSvg.addEventListener('pointerleave', end);
+      mapSvg.addEventListener('click', (e) => { if (dragMoved) { e.stopPropagation(); e.preventDefault(); dragMoved = false; } }, true);
+      mapSvg.addEventListener('wheel', (e) => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoomAround(e.clientX, e.clientY, e.deltaY > 0 ? 1.12 : 1 / 1.12); }, { passive: false });
+      window.addEventListener('resize', () => { if (mapReady) applyView(); });
+    })();
+
+    /* ---------- Route map: selection ---------- */
+    function traceRoutePreset(preset) {
+      switchPageView('map');
+      selectLandmark(preset === 'infocity-to-project' ? 'infocity2' : 'gohira-chhak');
+    }
+
+    function renderLandmarkList(filterCat = 'all') {
+      const entries = Object.entries(mapLandmarks).filter(([_, item]) => filterCat === 'all' || item.category === filterCat);
+      $('landmark-quick-list').innerHTML = entries.map(([key, item]) => `
+        <button type="button" onclick="selectLandmark('${key}', {scroll:true})" data-lm="${key}" class="lm-row press w-full text-left px-3.5 py-3 rounded-xl ${key === activeLandmark ? 'bg-goldSoft border-royalGold' : 'bg-ivoryBg border-emeraldDeep/10'} hover:bg-goldSoft/80 border hover:border-royalGold transition flex items-center justify-between gap-2 group">
+          <div>
+            <div class="font-bold text-xs sm:text-sm text-emeraldDeep group-hover:text-emeraldDark">${item.title}</div>
+            <div class="text-[11px] text-slate-500">${item.direction}</div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-xs text-slate-400 group-hover:text-amber-700"></i>
+        </button>`).join('');
+    }
+
+    function selectLandmark(key, opts = {}) {
+      const lm = mapLandmarks[key]; if (!lm) return;
+      activeLandmark = key; haptic(6);
+      $('lm-badge').textContent = lm.badge; $('lm-direction').textContent = lm.direction;
+      $('lm-title').textContent = lm.title; $('lm-desc').textContent = lm.desc; $('lm-route-text').textContent = lm.routeText;
+      $('toast-badge').textContent = lm.badge; $('toast-title').textContent = lm.title;
+
+      const routeEl = $('active-route-highlight'); if (routeEl && lm.routePath) routeEl.setAttribute('d', lm.routePath);
+
+      document.querySelectorAll('.map-node').forEach((n) => n.classList.toggle('is-selected', n.dataset.key === key));
+      document.querySelectorAll('.lm-row').forEach((r) => {
+        const on = r.dataset.lm === key;
+        r.classList.toggle('bg-goldSoft', on); r.classList.toggle('border-royalGold', on);
+        r.classList.toggle('bg-ivoryBg', !on); r.classList.toggle('border-emeraldDeep/10', !on);
+      });
+
+      const waMsg = encodeURIComponent(`Hello Dipti Ranjan Mahapatra, I was exploring the Suvam King's Valley Route Map near ${lm.title}. Please share plot details and site visit timings.`);
+      $('lm-whatsapp-btn').href = `https://wa.me/917681037392?text=${waMsg}`;
+
+      if (opts.focus !== false && mapReady) focusLandmark(key);
+      if (opts.scroll) $('map-canvas-wrapper').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function scrollToLandmarkCard() { $('landmark-detail-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+
+    function filterMapCategory(cat) {
+      document.querySelectorAll('.map-cat-btn').forEach((btn) => {
+        const on = btn.dataset.cat === cat;
+        btn.classList.toggle('bg-emeraldDeep', on); btn.classList.toggle('text-white', on);
+        btn.classList.toggle('bg-ivoryBg', !on); btn.classList.toggle('text-emeraldDeep', !on);
+        btn.classList.toggle('font-extrabold', on); btn.classList.toggle('font-bold', !on);
+      });
+      document.querySelectorAll('.map-node').forEach((node) => {
+        node.style.opacity = (cat === 'all' || node.dataset.category === cat || node.dataset.category === 'project') ? '1' : '0.2';
+      });
+      renderLandmarkList(cat); haptic(4);
+    }
+
+    /* ---------- Page view switcher ---------- */
+    const viewOrder = ['overview', 'corridor', 'map'];
+    function switchPageView(view_) {
+      const views = { overview: $('view-overview'), corridor: $('view-corridor'), map: $('view-map') };
+      Object.entries(views).forEach(([key, el]) => {
+        if (!el) return;
+        if (key === view_) { el.classList.remove('hidden'); el.classList.remove('view-fade'); void el.offsetWidth; el.classList.add('view-fade'); }
+        else el.classList.add('hidden');
+      });
+
+      viewOrder.forEach((key) => {
+        const navBtn = $(`nav-btn-${key}`), bBtn = $(`bnav-${key}`), on = key === view_;
+        if (navBtn) {
+          navBtn.classList.toggle('bg-emeraldDeep', on); navBtn.classList.toggle('text-white', on); navBtn.classList.toggle('shadow-sm', on);
+          navBtn.classList.toggle('text-emeraldDeep', !on);
+        }
+        if (bBtn) { bBtn.classList.toggle('text-goldBright', on); bBtn.classList.toggle('text-sky-200', !on); }
+      });
+      const ind = $('bnav-indicator'); if (ind) ind.style.transform = `translateX(${viewOrder.indexOf(view_) * 100}%)`;
+
+      if (view_ === 'map') {
+        requestAnimationFrame(() => {
+          if (!mapReady) { mapReady = true; view = defaultView(); applyView(); }
+          else applyView();
+        });
+      }
+      toggleQuickActionMenu(false);
+      observeReveals();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ---------- Site visit modal ---------- */
+    function openCallbackModal() {
+      $('callback-modal').classList.remove('hidden'); document.body.style.overflow = 'hidden';
+      const s = $('callback-modal').firstElementChild; s.classList.remove('sheet-in'); void s.offsetWidth; s.classList.add('sheet-in');
+    }
+    function closeCallbackModal() { $('callback-modal').classList.add('hidden'); document.body.style.overflow = ''; }
+    function setVisitDay(v) { $('visit-day').value = v; haptic(4); }
+    function submitSiteVisitWhatsApp(e) {
+      e.preventDefault();
+      const name = $('visit-name').value.trim(), interest = $('visit-interest').value, day = $('visit-day').value.trim() || 'At earliest convenience';
+      const message = `Hello Dipti Ranjan Mahapatra, my name is ${name}. I am interested in ${interest} at Suvam King's Valley (50-Acre Integrated Township, Infovalley-2). Preferred site visit: ${day}.`;
+      window.open(`https://wa.me/917681037392?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+      closeCallbackModal();
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeCallbackModal(); toggleQuickActionMenu(false); } });
+
+    /* ---------- Quick-action menu ---------- */
+    let isQuickMenuOpen = false;
+    function toggleQuickActionMenu(forceState) {
+      isQuickMenuOpen = typeof forceState === 'boolean' ? forceState : !isQuickMenuOpen;
+      const menu = $('quick-action-menu'), toggleBtn = $('quick-action-toggle'), icon = $('quick-action-icon'), label = $('quick-action-label');
+      const bd = $('quick-action-backdrop'), bIcon = $('bnav-connect-icon'), bBtn = $('bnav-connect');
+      if (!menu) return;
+      if (isQuickMenuOpen) {
+        menu.classList.remove('hidden'); menu.classList.remove('sheet-in'); void menu.offsetWidth; menu.classList.add('sheet-in');
+        bd.classList.remove('hidden');
+        toggleBtn.setAttribute('aria-expanded', 'true'); bBtn.setAttribute('aria-expanded', 'true');
+        if (icon) icon.className = 'fa-solid fa-xmark text-base'; if (label) label.textContent = 'Minimise';
+        if (bIcon) bIcon.className = 'fa-solid fa-xmark text-base';
+      } else {
+        menu.classList.add('hidden'); bd.classList.add('hidden');
+        toggleBtn.setAttribute('aria-expanded', 'false'); bBtn.setAttribute('aria-expanded', 'false');
+        if (icon) icon.className = 'fa-solid fa-bars text-sm'; if (label) label.textContent = 'Connect & Maps';
+        if (bIcon) bIcon.className = 'fa-solid fa-headset text-base';
+      }
+    }
+
+    /* ---------- Transparent Suvam logo rendering (image_fc6f3d.png / image_fbf643.png) ---------- */
+    function renderTransparentSuvamLogos() {
+      const targets = [
+        { id: 'suvam-header-logo', isDarkBg: false },
+        { id: 'suvam-footer-logo', isDarkBg: true },
+        { id: 'suvam-modal-logo', isDarkBg: false }
+      ];
+      const logoSources = ['image_fc6f3d.png', 'image_fbf643.png'];
+      let sourceIdx = 0;
+
+      const img = new Image();
+      img.onload = function () {
+        const tempCanvas = document.createElement('canvas');
+        tempCanvas.width = img.naturalWidth || img.width; tempCanvas.height = img.naturalHeight || img.height;
+        const tCtx = tempCanvas.getContext('2d'); tCtx.drawImage(img, 0, 0);
+        const imgData = tCtx.getImageData(0, 0, tempCanvas.width, tempCanvas.height), data = imgData.data;
+        let minX = tempCanvas.width, minY = tempCanvas.height, maxX = 0, maxY = 0, hasContent = false;
+        for (let y = 0; y < tempCanvas.height; y++) {
+          for (let x = 0; x < tempCanvas.width; x++) {
+            const idx = (y * tempCanvas.width + x) * 4, brightness = Math.max(data[idx], data[idx + 1], data[idx + 2]);
+            if (brightness < 24) data[idx + 3] = 0;
+            else if (brightness < 48) data[idx + 3] = Math.round(((brightness - 24) / 24) * 255);
+            if (data[idx + 3] > 20) { hasContent = true; if (x < minX) minX = x; if (x > maxX) maxX = x; if (y < minY) minY = y; if (y > maxY) maxY = y; }
+          }
+        }
+        tCtx.putImageData(imgData, 0, 0);
+        const pad = 6;
+        const sx = hasContent ? Math.max(0, minX - pad) : 0, sy = hasContent ? Math.max(0, minY - pad) : 0;
+        const sw = hasContent ? Math.min(tempCanvas.width - sx, (maxX - minX) + pad * 2) : tempCanvas.width;
+        const sh = hasContent ? Math.min(tempCanvas.height - sy, (maxY - minY) + pad * 2) : tempCanvas.height;
+        targets.forEach((t) => {
+          const canvas = $(t.id); if (!canvas) return;
+          canvas.width = sw; canvas.height = sh;
+          const ctx = canvas.getContext('2d'); ctx.clearRect(0, 0, sw, sh);
+          if (t.isDarkBg) { ctx.fillStyle = 'rgba(255, 255, 255, 0.94)'; ctx.beginPath(); ctx.roundRect(0, 0, sw, sh, 16); ctx.fill(); }
+          ctx.drawImage(tempCanvas, sx, sy, sw, sh, 0, 0, sw, sh);
+        });
+      };
+      img.onerror = function () {
+        sourceIdx++;
+        if (sourceIdx < logoSources.length) {
+          img.src = logoSources[sourceIdx];
+          return;
+        }
+        targets.forEach((t) => {
+          const canvas = $(t.id); if (!canvas) return;
+          canvas.width = 240; canvas.height = 68;
+          const ctx = canvas.getContext('2d'); ctx.clearRect(0, 0, 240, 68);
+          ctx.font = '800 28px "Plus Jakarta Sans", sans-serif';
+          ctx.fillStyle = t.isDarkBg ? '#60A5FA' : '#0B4F8A'; ctx.fillText('SU', 12, 38);
+          ctx.fillStyle = '#F37021'; ctx.fillText('V', 54, 38);
+          ctx.fillStyle = t.isDarkBg ? '#60A5FA' : '#0B4F8A'; ctx.fillText('AM', 76, 38);
+          ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
+          ctx.fillStyle = t.isDarkBg ? '#E2E8F0' : '#1E293B'; ctx.fillText('Infra Projects Pvt. Ltd.', 12, 56);
+        });
+      };
+      img.src = logoSources[sourceIdx];
+    }
+
+    /* ---------- Init ---------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTransparentSuvamLogos();
+      renderPillars();
+      renderGrowthChart(true);
+      updatePlotCalculation();
+      renderCorridorProjects('all');
+      renderLandmarkList('all');
+      bindDots('hero-badges', 'hero-badges-dots');
+      applyStagger();
+      observeReveals();
+    });
+  </script>
+</body>
+</html>
